@@ -905,7 +905,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-11-29"
+    "scanned_date": "2026-11-30"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -2472,7 +2472,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-11-29"
+    "scanned_date": "2026-11-30"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -2516,7 +2516,53 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-11-29"
+    "scanned_date": "2026-11-30"
+  },
+  {
+    "job_id": "hml_https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer",
+    "title": "Cloud DevSecOps Engineer",
+    "company": "Zact",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-11-19",
+    "url": "https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer?utm_source=api",
+    "source": "Himalayas",
+    "description": "Zact  is a leading fintech innovator specializing in cutting-edge payments apps. We are currently expanding our team and looking to hire a Cloud DevSecOps Engineer to champion our \"shift-left\" security initiatives. This is an exciting opportunity to embed security seamlessly into our infrastructure systems, leveraging cloud technologies and automated security practices to build resilient, compliant, and highly secure solutions. \n Where You Are \n We are a fully remote company with a focus on hiring in India. While we embrace a remote-first culture, time zones will be an important consideration for collaboration. Some flexibility for overlapping hours with EU/US team leads is expected. \n What You'll Do \n \n Integrate and automate security controls directly into CI/CD pipelines, ensuring continuous vulnerability scanning, code analysis, and secure software delivery. \n Design, implement, and maintain secure Infrastructure as Code across multiple environments, primarily focusing on Google Cloud (GCP). \n Drive compliance and continuous auditing, acting as the primary technical point of contact for automated and manual evidence collection, with a heavy focus on PCI-DSS and supporting SOC 2 requirements. \n Manage and enforce Identity and Access Management (IAM), network security policies, and encryption standards across all cloud environments. \n Conduct continuous infrastructure security monitoring, threat modeling, and automated compliance auditing using tools like GCP Security Comma",
+    "vikas_score": 65,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (DevSecOps).",
+        "Posting asks for skills in the profile: DevSecOps, SAST, DAST, CSPM, Cloud Security.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [
+        "This reads as an individual-contributor role well below 14 years of security leadership."
+      ],
+      "gaps": [
+        "SOC 2",
+        "Kubernetes",
+        "Python"
+      ]
+    },
+    "diksha_score": 75,
+    "diksha_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Posting asks for skills in the profile: Terraform, IaC, Bash, Scripting, Automation.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "Helm",
+        "Python",
+        "Networking"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-11-30"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -2670,7 +2716,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-11-29"
+    "scanned_date": "2026-11-30"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -2745,52 +2791,6 @@
     },
     "status": "new",
     "scanned_date": "2026-11-20"
-  },
-  {
-    "job_id": "fh_cyber-risk-sme-noida-pwc-net-connect-gkfty4vf",
-    "title": "Cyber Risk SME _Noida_PWC",
-    "company": "Net Connect",
-    "location": "Noida; Gurugram; Delhi / NCR",
-    "salary": "INR 500,000–1,200,000",
-    "posted_date": "2026-11-17",
-    "url": "https://www.naukri.com/job-listings-cyber-risk-sme-noida-pwc-net-connect-noida-gurugram-delhi-ncr-5-to-10-years-171126033150?utm_source=freehire.me",
-    "source": "FreeHire",
-    "via": "naukri",
-    "description": "*Note: Welocity AI Interview must should attend,*\n\n*Job Opening for the position : PWC*\n\n*Location Noida*\n\n*Payroll Company: Netconnectglobal (30Yrs Old Organization, ISO Certified)*\n\n*Project Deployment: PWC*\n\nLead Cyber Risk SME responsible for guiding enterprise-wide cybersecurity risk management initiatives within a consulting environment based in Noida. Drive risk assessment programs, risk register governance, and mitigation planning to reduce cyber exposure for clients. Develop and enforce security policies, procedures, and governance frameworks aligned with ISO 27001:2022 and NIST CSF, ensuring robust risk posture across engagements. Collaborate with clients and internal stakeholders to implement third-party risk management (TPRM), vendor due diligence, onboarding, and continuous monitoring. Coordinate and support internal and external compliance audits, providing evidence, addressing audit observations, and ensuring timely remediation. Plan, execute, and govern Vulnerability Assessment & Penetration Testing (VAPT) programs, tracking remediation activities and validating risk reductions. Review and optimize IT continuity planning, business impact analysis (BIA), and disaster recovery capabilities to sustain critical operations during disruptions. Lead cyber incident simulation exercises (table-top drills) to assess preparedness, identify gaps, and drive organizational readiness; translate findings into concrete actions for leadership.\n\nProfile\n\n- Experience: Level 4 (6",
-    "vikas_score": 62,
-    "vikas_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Title is in the right field (Cyber).",
-        "Posting asks for skills in the profile: ISO 27001, NIST, TPRM, Vendor Risk.",
-        "Based in Delhi NCR (Noida; Gurugram; Delhi / NCR)."
-      ],
-      "red_flags": [
-        "This reads as an individual-contributor role well below 14 years of security leadership."
-      ],
-      "gaps": [
-        "CISSP",
-        "CISM",
-        "CRISC",
-        "GDPR",
-        "RBI",
-        "SEBI"
-      ]
-    },
-    "diksha_score": 13,
-    "diksha_fit": {
-      "band": "Poor fit",
-      "reasons": [
-        "Posting asks for skills in the profile: Monitoring.",
-        "Based in Delhi NCR (Noida; Gurugram; Delhi / NCR)."
-      ],
-      "red_flags": [
-        "The posting isn't about this field."
-      ],
-      "gaps": []
-    },
-    "status": "new",
-    "scanned_date": "2026-11-29"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/sun-king/jobs/application-security-engineer",
