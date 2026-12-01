@@ -717,6 +717,44 @@
     "scanned_date": "2026-11-24"
   },
   {
+    "job_id": "li_764512ec41",
+    "title": "CDI - Head of Cybersecurity for S&M and staff functions - F/H",
+    "company": "STMicroelectronics",
+    "location": "Noida, Uttar Pradesh, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/cdi-head-of-cybersecurity-for-s-m-and-staff-functions-f-h-at-stmicroelectronics-4497040801?position=2&pageNum=0&refId=Em9ExS0eRsWQkCwnhaRECQ%3D%3D&trackingId=HMCyulqOlbm5ON9cGHzL9w%3D%3D",
+    "description": "CDI - Head of Cybersecurity for S&M and staff functions - F/H at STMicroelectronics — Noida, Uttar Pradesh, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-01",
+    "suggested_profile": "vikas",
+    "vikas_score": 77,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “Head of Cybersecurity”.",
+        "Seniority fits (Head).",
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 15,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Seniority fits (staff).",
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field.",
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-01"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/one-identity/jobs/principal-security-engineer-cloud-and-infrastructure-security",
     "title": "Principal Security Engineer Cloud and Infrastructure Security",
     "company": "One Identity",
@@ -905,7 +943,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-11-30"
+    "scanned_date": "2026-12-01"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -2270,6 +2308,92 @@
     "scanned_date": "2026-11-27"
   },
   {
+    "job_id": "jcy_165218",
+    "title": "Senior Cloud Security Engineer (f/m/d)",
+    "company": "ecosio",
+    "location": "Remote (Austria)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-01",
+    "url": "https://jobicy.com/jobs/165218-senior-cloud-security-engineer-f-m-d-2",
+    "source": "Jobicy",
+    "description": "Company Description \n\n  ecosio  is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). \n Our brand slogan is  Connections That Work  as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first. \n\n  Job Description  \n You'll connect with the role if you enjoy... \n \n Identifying, implementing, and integrating security tools and controls to strengthen AWS and Kubernetes security posture and support threat modelling \n Identifying and mitigating security issues and misconfigurations across infrastructure and microservices \n Supporting audits, compliance initiatives, and security certifications \n Collaborating with cross-functional teams and the Security Chapter to implement and maintain security standards \n Working with technologies such as:\n \n Infrastructure: Kubernetes, AWS, ArgoCD, Helm, Terraform, HAProxy, GitLab CI \n Data storage and querying: MongoDB, Redis, Elasticsearch \n Monitoring and observability: Prometheus \n \n \n \n   Qualifications  \n To connect with ecosio it is important to have… \n \n Sever",
+    "vikas_score": 67,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: Threat Modelling, Cloud Security, AWS, ISO 27001.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "SOC 2",
+        "Kubernetes",
+        "Python"
+      ]
+    },
+    "diksha_score": 92,
+    "diksha_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: AWS, Terraform, Bash, Automation, Storage.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GitLab",
+        "ArgoCD",
+        "Helm",
+        "Python",
+        "Java",
+        "Prometheus"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-01"
+  },
+  {
+    "job_id": "jsp_linkedin_li-4496593287",
+    "title": "Center Security Head",
+    "company": "VAS Global",
+    "location": "New Delhi, Delhi, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-01",
+    "url": "https://www.linkedin.com/jobs/view/4496593287",
+    "source": "LinkedIn",
+    "via": "JobSpy",
+    "apply_email": "",
+    "description": "",
+    "vikas_score": 67,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Seniority fits (Head).",
+        "Based in Delhi NCR (New Delhi, Delhi, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 10,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (New Delhi, Delhi, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-01"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/canonical/jobs/head-of-security-operations",
     "title": "Head of Security Operations",
     "company": "Canonical",
@@ -2472,7 +2596,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-11-30"
+    "scanned_date": "2026-12-01"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -2516,53 +2640,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-11-30"
-  },
-  {
-    "job_id": "hml_https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer",
-    "title": "Cloud DevSecOps Engineer",
-    "company": "Zact",
-    "location": "Remote (India)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-11-19",
-    "url": "https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer?utm_source=api",
-    "source": "Himalayas",
-    "description": "Zact  is a leading fintech innovator specializing in cutting-edge payments apps. We are currently expanding our team and looking to hire a Cloud DevSecOps Engineer to champion our \"shift-left\" security initiatives. This is an exciting opportunity to embed security seamlessly into our infrastructure systems, leveraging cloud technologies and automated security practices to build resilient, compliant, and highly secure solutions. \n Where You Are \n We are a fully remote company with a focus on hiring in India. While we embrace a remote-first culture, time zones will be an important consideration for collaboration. Some flexibility for overlapping hours with EU/US team leads is expected. \n What You'll Do \n \n Integrate and automate security controls directly into CI/CD pipelines, ensuring continuous vulnerability scanning, code analysis, and secure software delivery. \n Design, implement, and maintain secure Infrastructure as Code across multiple environments, primarily focusing on Google Cloud (GCP). \n Drive compliance and continuous auditing, acting as the primary technical point of contact for automated and manual evidence collection, with a heavy focus on PCI-DSS and supporting SOC 2 requirements. \n Manage and enforce Identity and Access Management (IAM), network security policies, and encryption standards across all cloud environments. \n Conduct continuous infrastructure security monitoring, threat modeling, and automated compliance auditing using tools like GCP Security Comma",
-    "vikas_score": 65,
-    "vikas_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Title is in the right field (DevSecOps).",
-        "Posting asks for skills in the profile: DevSecOps, SAST, DAST, CSPM, Cloud Security.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [
-        "This reads as an individual-contributor role well below 14 years of security leadership."
-      ],
-      "gaps": [
-        "SOC 2",
-        "Kubernetes",
-        "Python"
-      ]
-    },
-    "diksha_score": 75,
-    "diksha_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Cloud).",
-        "Posting asks for skills in the profile: Terraform, IaC, Bash, Scripting, Automation.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Helm",
-        "Python",
-        "Networking"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-11-30"
+    "scanned_date": "2026-12-01"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -2716,7 +2794,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-11-30"
+    "scanned_date": "2026-12-01"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -2911,5 +2989,48 @@
     },
     "status": "new",
     "scanned_date": "2026-11-09"
+  },
+  {
+    "job_id": "hml_https://himalayas.app/companies/highlevel/jobs/director-cloud-infrastructure",
+    "title": "Director, Cloud Infrastructure",
+    "company": "HighLevel",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-11-19",
+    "url": "https://himalayas.app/companies/highlevel/jobs/director-cloud-infrastructure?utm_source=api",
+    "source": "Himalayas",
+    "description": "About  HighLevel :   HighLevel  is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today,  HighLevel  supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on  HighLevel  have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. By centralizing conversations, automation and intelligence into one system, we help businesses move faster, reduce complexity and execute efficiently. Behind the platform,  HighLevel  powers more than 4 billion API hits and 2.5 billion message events daily. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability.   Our People  With over 2,000 team members across 10+ countries,  HighLevel  operates as a global, remote-first organization built for speed and ownership. We value initiative, clarity and execution, creating space for ambitious people to build systems that support millions of businesses worldwide. Here, innovation thrives, ideas are celebrated and people come first, no matter where they call home.   Our Impact  Every month,  HighLevel  enables more than 1.5 billion messages, 200 million leads and 20 million conversations for the more than 1 million businesses we support. Behind those numbers are real peop",
+    "vikas_score": 60,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Seniority fits (Director).",
+        "Posting asks for skills in the profile: Vulnerability Management, Cloud Security, GCP, ISO 27001, GRC.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "SOC 2",
+        "Business Continuity"
+      ]
+    },
+    "diksha_score": 57,
+    "diksha_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Posting asks for skills in the profile: Infrastructure-as-Code, IaC, Automation, FinOps, Cost Optimization.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": [
+        "GCP",
+        "Networking"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-01"
   }
 ]
