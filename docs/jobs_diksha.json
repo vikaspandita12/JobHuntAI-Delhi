@@ -2131,47 +2131,6 @@
     "scanned_date": "2026-11-24"
   },
   {
-    "job_id": "hml_https://himalayas.app/companies/mondelez-international/jobs/senior-cloud-engineer",
-    "title": "Senior Cloud Engineer",
-    "company": "Mondelēz International",
-    "location": "Remote (India)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-11-23",
-    "url": "https://himalayas.app/companies/mondelez-international/jobs/senior-cloud-engineer?utm_source=api",
-    "source": "Himalayas",
-    "description": "Job Description   Are You Ready to Make It Happen at  Mondelēz International ?    Join our Mission to Lead the Future of Snacking. Make It Uniquely Yours.   You work with business and IT stakeholders to support a future-state vision in terms of requirements, principles and models in a specific technology, process or function.  How you will contribute  You will work closely with the enterprise architecture team to chart technology roadmaps, standards, best practices and guiding principles, providing your subject matter expertise and technical capabilities to oversee specific applications in architecture forums and when participating in workshops for business function requirements. In collaboration with the enterprise architecture and solution teams, you will help evaluate specific applications with a goal to bring in new capabilities based on the strategic roadmap. You will also deliver seamless integration with the existing ecosystem and support project teams in implementing these new technologies, offer input regarding decisions on key technology purchases to align IT investments with business strategies while reducing risk and participate in technology product evaluation processes and Architecture Review Board governance for project solutions.  What you will bring  A desire to drive your future and accelerate your career. You will bring experience and knowledge in:  \n Defining and driving successful solution architecture strategy and standards \n Components of holistic enter",
-    "vikas_score": 39,
-    "vikas_fit": {
-      "band": "Poor fit",
-      "reasons": [
-        "Posting asks for skills in the profile: Incident Response, AWS, Azure, GCP.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Python",
-        "Data Privacy"
-      ]
-    },
-    "diksha_score": 98,
-    "diksha_fit": {
-      "band": "Excellent fit",
-      "reasons": [
-        "Title matches a target role: “Cloud Engineer”.",
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, Automation, Cost Optimization, Cloud Governance.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-01"
-  },
-  {
     "job_id": "fh_azure-cloud-architect-aliqan-services-pg46gwgi",
     "title": "Azure Cloud Architect",
     "company": "Aliqan Services",
@@ -3176,60 +3135,20 @@
     "scanned_date": "2026-11-19"
   },
   {
-    "job_id": "hml_https://himalayas.app/companies/99brightminds/jobs/salesforce-devops-engineer",
-    "title": "Salesforce DevOps Engineer",
-    "company": "99brightminds",
-    "location": "Remote (Egypt, India, Jordan)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-11-19",
-    "url": "https://himalayas.app/companies/99brightminds/jobs/salesforce-devops-engineer?utm_source=api",
-    "source": "Himalayas",
-    "description": "99BrightMinds provides offshore development centers, IT staff augmentation, managed software teams, and technology leadership services that help clients move their digital transformation initiatives forward. Working across the Information Technology and Services sector, the company supports complex software delivery needs with scalable engineering capability and hands-on technical leadership.  As a Salesforce DevOps Engineer, you will help strengthen the release and deployment foundation behind a large-scale Salesforce program. This role is focused on creating reliable, efficient delivery workflows that support multiple development teams, improve governance, and enable consistent change management in a fast-paced Agile environment.  Responsibilities  \n Build, maintain, and optimize CI/CD pipelines for Salesforce deployments. \n Manage source control repositories, branching strategies, and release management processes. \n Administer Salesforce sandbox environments and coordinate deployments across multiple Salesforce orgs. \n Automate testing, validation, and code-quality checks within deployment pipelines. \n Troubleshoot deployment and environment issues for development teams. \n Implement DevOps best practices to improve deployment reliability, speed, and governance. \n Monitor release activities and ensure successful delivery across environments. \n Collaborate with developers, QA teams, business stakeholders, and Agile delivery teams. \n  Requirements  Requirements  \n 4+ years of",
-    "vikas_score": 8,
-    "vikas_fit": {
-      "band": "Poor fit",
-      "reasons": [
-        "Posting asks for skills in the profile: Azure.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [
-        "The posting isn't about this field."
-      ],
-      "gaps": []
-    },
-    "diksha_score": 93,
-    "diksha_fit": {
-      "band": "Excellent fit",
-      "reasons": [
-        "Title matches a target role: “DevOps Engineer”.",
-        "Posting asks for skills in the profile: IaC, Automation, Agile, Scrum, DevOps.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Jenkins",
-        "GitLab",
-        "Azure DevOps"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-01"
-  },
-  {
-    "job_id": "hml_https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/azure-devops-engineer-1268829661",
-    "title": "Azure DevOps Engineer",
-    "company": "PradeepIT Consulting Services Pvt Ltd",
+    "job_id": "hml_https://himalayas.app/companies/drivetrain/jobs/site-reliability-engineer-sre",
+    "title": "Site Reliability Engineer - SRE",
+    "company": "Drivetrain",
     "location": "Remote (India)",
     "salary": "Not disclosed",
-    "posted_date": "2026-11-29",
-    "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/azure-devops-engineer-1268829661?utm_source=api",
+    "posted_date": "2026-10-06",
+    "url": "https://himalayas.app/companies/drivetrain/jobs/site-reliability-engineer-sre?utm_source=api",
     "source": "Himalayas",
-    "description": "About the﻿ job  Accelerate ﻿your career with PradeepIT  PradeepIT is one of the largest, globally recognized IT Consulting firm to connect Indias deeply vetted talent team to global customer.  Were headquartered in Bengaluru, Silicon Valley of India. PradeepITs customers include SAP Lab, Bosch, Rolls-Royce, Daikin, Daimler and J&J and hundreds of other Fortune 500 companies and fast-growing startups.  With continuous hard work and working remotely by choice, PradeepIT is certified as a Great Place to Work! Trusted by leading brands and fortune 500 companies from around the world, we have achieved:  6+ Years of Experience  580+ Open source technology Consultant  120+ SAP Consultant  40+ Salesforce Consultant  60+ Adobe Consultant  100+ Mobility Consultant  890+ Clients in APAC, EMEA & USA  Our Beliefs  PradeepIT believes in connecting people across the globe and provide them an opportunity work on remotely. Being a people-first organization, PradeepIT constantly strives for individuals who won't just keep up, but break new ground, work with cutting edge technology and ramp-up their skills with course created by our Vertical Heads, Senior Architect for freely with help of PradeepIT Academy.  What You will do  We're looking for bright Senior DevOps engineers that are deeply experienced individual contributors and dynamic team leaders, to join our dedicated  DevOps Practice Group . As a Senior DevOps practitioner at Zemoso youll use your expertise to provide DevSecOps services to",
-    "vikas_score": 25,
+    "description": "Drivetrain  is on a mission to empower businesses to make better decisions. Our financial planning & decision-making platform helps companies scale and achieve their targets predictably.   \n Drivetrain  is a remote-first company headquartered in the San Francisco Bay Area. Founded in 2021 by a couple of ex-Googlers,  Drivetrain  is a fast-growing company on a trajectory for success with backing from leading venture capital firms.    Drivetrain  provides a great culture for its employees to thrive in and be happy.    \n 💜 Remote-friendly:   Drivetrain  brings together the best and the brightest, no matter where they are and provides them a great degree of autonomy. We trust our people.  \n 🗣️ Open & transparent:   We know that when our creators have access to all the information they need, their best work will emerge.  \n 👏 Idea-friendly:   We provide an environment to explore new ideas, to take risks, to make mistakes, and to learn, so you can succeed. Anyone in the company can come up with great ideas and become a catalyst for positive change. We let the best ideas win.  \n 👥 Customer-centric:   We follow a product-led growth strategy, continuously  learning from our customers and collaborating to build the amazing software that  Drivetrain  is.  As a Senior Site Reliability Engineer at  Drivetrain , you will be a cornerstone of our engineering organization, ensuring our fast-growing SaaS platform remains highly available, performant, and secure. At this stage of our growth, sca",
+    "vikas_score": 31,
     "vikas_fit": {
       "band": "Poor fit",
       "reasons": [
-        "Posting asks for skills in the profile: DevSecOps, Azure.",
+        "Posting asks for skills in the profile: Incident Response, AWS, GCP, IAM.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
@@ -3242,20 +3161,59 @@
     "diksha_fit": {
       "band": "Excellent fit",
       "reasons": [
-        "Title matches a target role: “DevOps Engineer”.",
-        "Posting asks for skills in the profile: Terraform, IaC, PowerShell, Bash, Scripting.",
+        "Title matches a target role: “Site Reliability Engineer”.",
+        "Posting asks for skills in the profile: AWS, Multi-Cloud, Terraform, IaC, Automation.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
+        "GCP",
+        "EKS",
         "Jenkins",
-        "Azure DevOps",
         "Python",
+        "Prometheus",
+        "Grafana"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-03"
+  },
+  {
+    "job_id": "hml_https://himalayas.app/companies/supersourcing/jobs/sre-site-reliability-engineer",
+    "title": "SRE (Site Reliability Engineer)",
+    "company": "Supersourcing",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-10-11",
+    "url": "https://himalayas.app/companies/supersourcing/jobs/sre-site-reliability-engineer?utm_source=api",
+    "source": "Himalayas",
+    "description": "About the job  Site Reliability Engineering (SRE) combines software and systems engineering to build and run large-scale, massively distributed, fault-tolerant systems. SRE ensures that the servicesboth our internally critical and our externally-visible systemshave reliability, uptime appropriate to customer's needs and a fast rate of improvement. Additionally, SREs will keep an ever-watchful eye on our systems capacity and performance.  As a Site Reliability Engineer, you will have the opportunity to manage the complex challenges of scale which are unique to Digitization, while using your expertise in coding, algorithms, complexity analysis and large-scale system design. You will provide scalable, reliable, durable, and secure applications for our customers and internal users. You will help build highly reliable applications using a customer-first approach while innovating technically. You will understand our customer's needs and how we can meet them.   Responsibilities  \n   Work with the Site Reliability Engineering team, Development team, and other partner teams to ensure that applications reliability, efficiency, and performance meets our customer's needs, while keeping the service's operation's reliable, scalable, and automated.   \n  Develop and implement projects that improve system reliability, efficiency, and performance   \n  Partner with development teams on feature launches to ensure our customers are delivered reliable and scalable functionality.   \n  Build a deep ",
+    "vikas_score": 26,
+    "vikas_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Posting asks for skills in the profile: AWS, Splunk, IAM.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 93,
+    "diksha_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title matches a target role: “Site Reliability Engineer”.",
+        "Posting asks for skills in the profile: AWS, Terraform, Agile, EC2, S3.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "EKS",
         "Java"
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-01"
+    "scanned_date": "2026-12-03"
   },
   {
     "job_id": "rok_1133025",
@@ -3603,53 +3561,6 @@
     "scanned_date": "2026-11-24"
   },
   {
-    "job_id": "jcy_165218",
-    "title": "Senior Cloud Security Engineer (f/m/d)",
-    "company": "ecosio",
-    "location": "Remote (Austria)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-01",
-    "url": "https://jobicy.com/jobs/165218-senior-cloud-security-engineer-f-m-d-2",
-    "source": "Jobicy",
-    "description": "Company Description \n\n  ecosio  is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). \n Our brand slogan is  Connections That Work  as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first. \n\n  Job Description  \n You'll connect with the role if you enjoy... \n \n Identifying, implementing, and integrating security tools and controls to strengthen AWS and Kubernetes security posture and support threat modelling \n Identifying and mitigating security issues and misconfigurations across infrastructure and microservices \n Supporting audits, compliance initiatives, and security certifications \n Collaborating with cross-functional teams and the Security Chapter to implement and maintain security standards \n Working with technologies such as:\n \n Infrastructure: Kubernetes, AWS, ArgoCD, Helm, Terraform, HAProxy, GitLab CI \n Data storage and querying: MongoDB, Redis, Elasticsearch \n Monitoring and observability: Prometheus \n \n \n \n   Qualifications  \n To connect with ecosio it is important to have… \n \n Sever",
-    "vikas_score": 67,
-    "vikas_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: Threat Modelling, Cloud Security, AWS, ISO 27001.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "SOC 2",
-        "Kubernetes",
-        "Python"
-      ]
-    },
-    "diksha_score": 92,
-    "diksha_fit": {
-      "band": "Excellent fit",
-      "reasons": [
-        "Title is in the right field (Cloud).",
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, Bash, Automation, Storage.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GitLab",
-        "ArgoCD",
-        "Helm",
-        "Python",
-        "Java",
-        "Prometheus"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-01"
-  },
-  {
     "job_id": "jsp_indeed_in-dd249957bd4409db",
     "title": "DevOps engineer",
     "company": "ROHDE & SCHWARZ GmbH & Co. KG",
@@ -3845,24 +3756,27 @@
     "scanned_date": "2026-11-23"
   },
   {
-    "job_id": "jcy_164681",
-    "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)",
-    "company": "Truelogic",
-    "location": "Remote (Brazil)",
+    "job_id": "jcy_165218",
+    "title": "Senior Cloud Security Engineer (f/m/d)",
+    "company": "ecosio",
+    "location": "Remote (Austria)",
     "salary": "Not disclosed",
-    "posted_date": "2026-11-28",
-    "url": "https://jobicy.com/jobs/164681-senior-back-end-engineer-net-azure-creative-media-social-brazil",
+    "posted_date": "2026-12-01",
+    "url": "https://jobicy.com/jobs/165218-senior-cloud-security-engineer-f-m-d-2",
     "source": "Jobicy",
-    "description": "About  Truelogic   \n At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. \n Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. \n By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. \n\n  Our Client  \n Our client is an award-winning, independent creative and advertising agency with a rich history of redefining the industry through bold ideas and innovative thinking. Since its founding in 1965, the company has partnered with some of the world's most recognized brands to deliver impactful, results-driven marketing solutions. Combining creativity, data, technology, and strategic business insight, the agency develops integrated campaigns across digital, social, media, and performance marketing, helping brands build meaningful connections with audiences and drive mea",
-    "vikas_score": 28,
+    "description": "Company Description \n\n  ecosio  is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). \n Our brand slogan is  Connections That Work  as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first. \n\n  Job Description  \n You'll connect with the role if you enjoy... \n \n Identifying, implementing, and integrating security tools and controls to strengthen AWS and Kubernetes security posture and support threat modelling \n Identifying and mitigating security issues and misconfigurations across infrastructure and microservices \n Supporting audits, compliance initiatives, and security certifications \n Collaborating with cross-functional teams and the Security Chapter to implement and maintain security standards \n Working with technologies such as:\n \n Infrastructure: Kubernetes, AWS, ArgoCD, Helm, Terraform, HAProxy, GitLab CI \n Data storage and querying: MongoDB, Redis, Elasticsearch \n Monitoring and observability: Prometheus \n \n \n \n   Qualifications  \n To connect with ecosio it is important to have… \n \n Sever",
+    "vikas_score": 67,
     "vikas_fit": {
-      "band": "Poor fit",
+      "band": "Possible fit",
       "reasons": [
-        "Posting asks for skills in the profile: Azure.",
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: Threat Modelling, Cloud Security, AWS, ISO 27001.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
+        "SOC 2",
+        "Kubernetes",
         "Python"
       ]
     },
@@ -3870,59 +3784,61 @@
     "diksha_fit": {
       "band": "Excellent fit",
       "reasons": [
-        "Title is in the right field (Azure).",
+        "Title is in the right field (Cloud).",
         "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: Microsoft Azure, Terraform, ARM Templates, Azure Monitor, Observability.",
+        "Posting asks for skills in the profile: AWS, Terraform, Storage, Kubernetes, Monitoring.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "Azure DevOps",
-        "Python"
+        "GitLab",
+        "ArgoCD",
+        "Helm",
+        "Prometheus"
       ]
     },
     "status": "new",
     "scanned_date": "2026-12-01"
   },
   {
-    "job_id": "jcy_164691",
-    "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)",
-    "company": "Truelogic",
-    "location": "Remote (Mexico)",
+    "job_id": "jcy_165511",
+    "title": "Engineering Manager - Platform",
+    "company": "Vonage",
+    "location": "Remote (Poland)",
     "salary": "Not disclosed",
-    "posted_date": "2026-11-28",
-    "url": "https://jobicy.com/jobs/164691-senior-back-end-engineer-net-azure-creative-media-social-mexico",
+    "posted_date": "2026-12-02",
+    "url": "https://jobicy.com/jobs/165511-engineering-manager-platform-2",
     "source": "Jobicy",
-    "description": "About  Truelogic   \n At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. \n Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. \n By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. \n\n  Our Client  \n Our client is an award-winning, independent creative and advertising agency with a rich history of redefining the industry through bold ideas and innovative thinking. Since its founding in 1965, the company has partnered with some of the world's most recognized brands to deliver impactful, results-driven marketing solutions. Combining creativity, data, technology, and strategic business insight, the agency develops integrated campaigns across digital, social, media, and performance marketing, helping brands build meaningful connections with audiences and drive mea",
-    "vikas_score": 28,
+    "description": "Join  Vonage  and help us innovate cloud communications for businesses worldwide!  \n  Vonage Communications APIs:   \n As an emerging leader in the $10B+ communications API market, we empower global brands to connect better with their customers, employees, and partners through transformative communications experiences. For example, Vonage API solutions empower organizations to build their custom omnichannel communications structure. This allows them to reach and engage customers on their preferred schedule and channel — including voice, video, and messaging. Think of a rideshare service instantly connecting with customers, hospital staff conducting remote monitoring, customers verifying their identity before completing a purchase, AI virtual agents servicing customers around the clock, and much more. As businesses continue to shift to a real-time, customer-centric communications model, we are experiencing a time of impressive growth. \n  Why this role matters  \n Platform engineering sits at the heart of how software gets built at scale, and this team will help define how Vonage works. You will lead a group of engineers who are directly responsible for the platforms, workflows, and automation that the wider engineering organisation depends on every day. The organisation is going through a meaningful platform evolution: modernising tooling, raising the automation ceiling, and standardising how engineering teams ship software at scale. There is real work to do, real complexity to ",
+    "vikas_score": 33,
     "vikas_fit": {
       "band": "Poor fit",
       "reasons": [
-        "Posting asks for skills in the profile: Azure.",
+        "Posting asks for skills in the profile: Incident Response, AWS.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "Python"
+        "Kubernetes"
       ]
     },
     "diksha_score": 90,
     "diksha_fit": {
       "band": "Excellent fit",
       "reasons": [
-        "Title is in the right field (Azure).",
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: Microsoft Azure, Terraform, ARM Templates, Azure Monitor, Observability.",
+        "Title is in the right field (Platform).",
+        "Seniority fits (Manager).",
+        "Posting asks for skills in the profile: AWS, Automation, Kubernetes, Monitoring, SRE.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "Azure DevOps",
-        "Python"
+        "EKS",
+        "ArgoCD"
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-01"
+    "scanned_date": "2026-12-03"
   },
   {
     "job_id": "li_9e143928f2",
@@ -4033,6 +3949,44 @@
     },
     "status": "new",
     "scanned_date": "2026-11-19"
+  },
+  {
+    "job_id": "li_27201d0d80",
+    "title": "Senior DevOps Engineer (Noida)– Azure Cloud Transformation & AI Automation(Immediate Joiner only)",
+    "company": "TechioSoft Systems",
+    "location": "Noida, Uttar Pradesh, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-noida-%E2%80%93-azure-cloud-transformation-ai-automation-immediate-joiner-only-at-techiosoft-systems-4496349913?position=2&pageNum=0&refId=Eq1%2BF5rWcZg%2FvQ4LK3U45w%3D%3D&trackingId=%2BKezUqUE0NZeEwkBwj0%2BkQ%3D%3D",
+    "description": "Senior DevOps Engineer (Noida)– Azure Cloud Transformation & AI Automation(Immediate Joiner only) at TechioSoft Systems — Noida, Uttar Pradesh, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-11-30",
+    "suggested_profile": "diksha",
+    "vikas_score": 21,
+    "vikas_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Posting asks for skills in the profile: Azure.",
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
+    },
+    "diksha_score": 89,
+    "diksha_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title matches a target role: “DevOps Engineer”.",
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: Automation, DevOps.",
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-03"
   },
   {
     "job_id": "rok_1131251",
@@ -4383,46 +4337,6 @@
     "scanned_date": "2026-11-12"
   },
   {
-    "job_id": "jcy_165132",
-    "title": "Storage Platform Engineer",
-    "company": "Supabase",
-    "location": "Remote (Anywhere)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-01",
-    "url": "https://jobicy.com/jobs/165132-storage-platform-engineer",
-    "source": "Jobicy",
-    "description": "About  Supabase   \n Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. \n\n  About the Role  \n Supabase runs millions of Postgres databases, and storage performance is now one of the biggest levers on how fast, reliable, and affordable they are. We're building a software-defined, NVMe-over-Fabrics storage platform underneath Supabase Postgres. Postgres stays unmodified, and the new layer delivers near-local-NVMe performance with the durability and flexibility of networked storage. \n As the senior engineer driving storage, you'll own this effort end to end: the architecture and build-vs-buy decisions, integration into our compute platform, and operating the system in production. \n Your first goal is raw Postgres I/O performance at scale. In the longer term, the layer you build will provide the block-level snapshots and copy-on-write clones behind database branching, fast restores, and instant resizes. Because it's software-defined, it will also travel with us as we expand beyond a single cloud provider into multi-cloud and colocated infrastructure. \n This is a foundational, high-ownership role. You'll set the technical direction for storage at Supabase and help grow the team around it. \n\n What You’ll Be Responsible For \n \n \n Lead the architecture of Supabase's NVMe-oF sto",
-    "vikas_score": 13,
-    "vikas_fit": {
-      "band": "Poor fit",
-      "reasons": [
-        "Posting asks for skills in the profile: Incident Response, AWS.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [
-        "The posting isn't about this field."
-      ],
-      "gaps": [
-        "Kubernetes"
-      ]
-    },
-    "diksha_score": 88,
-    "diksha_fit": {
-      "band": "Excellent fit",
-      "reasons": [
-        "Title matches a target role: “Platform Engineer”.",
-        "Posting asks for skills in the profile: AWS, Multi-Cloud, Storage, Kubernetes, Observability.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Networking"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-01"
-  },
-  {
     "job_id": "rok_1131089",
     "title": "Senior Cloud Architect ML AI",
     "company": "DoiT",
@@ -4735,6 +4649,46 @@
     },
     "status": "new",
     "scanned_date": "2026-11-29"
+  },
+  {
+    "job_id": "jsp_naukri_nk-021226053467",
+    "title": "Cloud Engineering Manager - Azure, DevOps & SRE",
+    "company": "Epam Systems",
+    "location": "Pune, Gurugram, Coimbatore, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-03",
+    "url": "https://www.naukri.com/job-listings-cloud-engineering-manager-azure-devops-sre-epam-systems-pune-gurugram-coimbatore-14-to-18-years-021226053467",
+    "source": "Naukri",
+    "via": "JobSpy",
+    "apply_email": "",
+    "description": "",
+    "vikas_score": 21,
+    "vikas_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Posting asks for skills in the profile: Azure.",
+        "Based in Delhi NCR (Pune, Gurugram, Coimbatore, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
+    },
+    "diksha_score": 87,
+    "diksha_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title matches a target role: “Cloud Engineer”.",
+        "Seniority fits (Manager).",
+        "Posting asks for skills in the profile: SRE, DevOps.",
+        "Based in Delhi NCR (Pune, Gurugram, Coimbatore, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-03"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/akamai-technologies/jobs/senior-site-reliability-engineer-3720683365",
@@ -5413,47 +5367,6 @@
     "scanned_date": "2026-11-30"
   },
   {
-    "job_id": "hml_https://himalayas.app/companies/nexcess-com/jobs/platform-sre",
-    "title": "Platform SRE",
-    "company": "Nexcess",
-    "location": "Remote (India)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-11-19",
-    "url": "https://himalayas.app/companies/nexcess-com/jobs/platform-sre?utm_source=api",
-    "source": "Himalayas",
-    "description": "About  Nexcess    \n  Nexcess  provides specialty cloud solutions for organizations where performance and compliance have to coexist. We serve businesses worldwide, from agencies scaling client sites to enterprises running mission-critical operations. We've built our reputation on deep technical expertise and genuine partnership with every client we work with. Behind every environment we manage is a team of people who take the craft seriously and keep showing up when it matters. \n  \n The Platform SRE is a member of the Platform SRE team, the group responsible for the operational health, resiliency, and modernization of our hosting and cloud infrastructure. This role sits at the intersection of systems engineering, site reliability engineering, and automation : combining hands-on technical debt remediation with large-scale automation and reliability practice. \n The Platform SRE team owns three core mandates: \n   1. Technical debt reduction :   systematically identifying and remediating aging firmware, kernels, operating systems, and software across the managed hosting fleet and managed application environments. \n   2. Automation of critical operational workflows :   provisioning, patching, remediation, and release processes across both managed apps and managed hosting fleets, with automated release planning and execution under human supervision (not “automation for automation’s sake,” but automation with a human checkpoint before production impact). \n   3. Reliability and incid",
-    "vikas_score": 22,
-    "vikas_fit": {
-      "band": "Poor fit",
-      "reasons": [
-        "Posting asks for skills in the profile: Incident Response.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Kubernetes"
-      ]
-    },
-    "diksha_score": 85,
-    "diksha_fit": {
-      "band": "Excellent fit",
-      "reasons": [
-        "Title matches a target role: “SRE”.",
-        "Posting asks for skills in the profile: Terraform, Infrastructure-as-Code, Scripting, Automation, Kubernetes.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Ansible",
-        "Prometheus",
-        "Grafana",
-        "Datadog"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-01"
-  },
-  {
     "job_id": "li_555857a405",
     "title": "Cloud Migration Lead Engineer",
     "company": "NTT DATA North America",
@@ -5699,6 +5612,41 @@
     },
     "status": "new",
     "scanned_date": "2026-11-25"
+  },
+  {
+    "job_id": "hml_https://himalayas.app/companies/minfy-technologies/jobs/cloud-solution-architect-8338248031",
+    "title": "Cloud Solution Architect",
+    "company": "Minfy Technologies",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-11-19",
+    "url": "https://himalayas.app/companies/minfy-technologies/jobs/cloud-solution-architect-8338248031?utm_source=api",
+    "source": "Himalayas",
+    "description": "This is a remote position.  ROLE  \n The successful candidate will have a background in leading a Presales / Architecture / Consultancy Team at a Solutions or Service Provider, Consultancy, IT Reseller or Systems Integrator. \n Provide our diverse range of customers with cloud agnostic, industry-leading advice and expertise to help them select the right technology solutions and make the most of them \n Lead presales cloud migration, Green field, Disaster Recovery, Cloud native application development opportunities across public, private and hybrid platforms from inception through to handover to sales with solution and commercial documentation for closure. \n Excellent in optimizing the Cloud infra Bill of material to create commercially viable and winnable bids \n Proven experience working on Govt & Commercial bids/RFPs \n Own cloud GTM message, driving and evangelising our opinion, breadth of capability and experiences to internal teams, customers and partners. \n   Requirements 20% - Engage with customer CXOs and IT Heads to represent cloud technology expertise using a combination of your own depth of cloud experience as well as the wider team to prove our capability, lead high-value opportunities and win profitable business  50% - Lead the development of the cloud business by working closely with internal teams and partners to build brand, create and build pipeline, develop services and drive standards and practices. Maintain documentation best practices and identify business ris",
+    "vikas_score": 28,
+    "vikas_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Posting asks for skills in the profile: AWS.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 84,
+    "diksha_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Seniority fits (Architect).",
+        "Posting asks for skills in the profile: AWS, Cloud Migration, Agile, Scrum.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-03"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/brightedge/jobs/devops-engineer",
@@ -6558,6 +6506,46 @@
     },
     "status": "new",
     "scanned_date": "2026-11-30"
+  },
+  {
+    "job_id": "jsp_linkedin_li-4497293506",
+    "title": "AWS Cloud Architect - Rz",
+    "company": "IAssess Consultants LLP",
+    "location": "New Delhi, Delhi, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-02",
+    "url": "https://www.linkedin.com/jobs/view/4497293506",
+    "source": "LinkedIn",
+    "via": "JobSpy",
+    "apply_email": "",
+    "description": "",
+    "vikas_score": 21,
+    "vikas_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Posting asks for skills in the profile: AWS.",
+        "Based in Delhi NCR (New Delhi, Delhi, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
+    },
+    "diksha_score": 82,
+    "diksha_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “Cloud Architect”.",
+        "Seniority fits (Architect).",
+        "Posting asks for skills in the profile: AWS.",
+        "Based in Delhi NCR (New Delhi, Delhi, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-03"
   },
   {
     "job_id": "fh_solution-architect-aws-snowflake-human-development-research-",
@@ -9496,6 +9484,42 @@
     "scanned_date": "2026-12-01"
   },
   {
+    "job_id": "li_1b30011677",
+    "title": "S&C GN - Tech Strategy & Transformation – AI Cloud Architect - Manager",
+    "company": "Accenture services Pvt Ltd",
+    "location": "Gurugram, Haryana, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/s-c-gn-tech-strategy-transformation-%E2%80%93-ai-cloud-architect-manager-at-accenture-services-pvt-ltd-4496958727?position=4&pageNum=0&refId=l5d7pZHMa9ybSgLQfU%2F6ew%3D%3D&trackingId=mlrtA5dPBjMCmgJcuZ5HHg%3D%3D",
+    "description": "S&C GN - Tech Strategy & Transformation – AI Cloud Architect - Manager at Accenture services Pvt Ltd — Gurugram, Haryana, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-02",
+    "suggested_profile": "diksha",
+    "vikas_score": 18,
+    "vikas_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
+    },
+    "diksha_score": 77,
+    "diksha_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “Cloud Architect”.",
+        "Seniority fits (Architect).",
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-03"
+  },
+  {
     "job_id": "fh_it-infrastructure-manager-vouchagram-india-oajmnjrs",
     "title": "It Infrastructure Manager",
     "company": "Vouchagram India",
@@ -10920,44 +10944,5 @@
     },
     "status": "new",
     "scanned_date": "2026-11-19"
-  },
-  {
-    "job_id": "jsp_indeed_in-94d7c8e44588cae5",
-    "title": "Site Reliability Engineer/ Expert/ Specialist",
-    "company": "SITA Switzerland Sarl",
-    "location": "DL, India (Remote)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-11-17",
-    "url": "https://careers.sita.aero/jobs/11668/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-    "source": "Indeed",
-    "via": "JobSpy",
-    "apply_email": "",
-    "description": "Overview:\n\n**WELCOME TO SITA**\n-------------------\n\nAt SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.\n\nYou'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a **Great Place to Work**® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.\n\nAre you ready to love your job?\n\nThe adventure begins right here, with you, at SITA.\n\n**PURPOSE**\n\nEnsure high product performance, reliability, and stability by proactively supporting products, resolving root causes of incidents, and implementing improvements that prevent recurrence. This role focuses on event management, automation, service deployment, and operational integration to improve efficiency and collaboration across service operations.\n\n**What will you do**\n\n* Build and maintain reliable support systems to ensure high availability and strong product performance.\n* Manage complex operational cases, incidents, and root cause analysis to deliver permanent fixes.\n* Define and maintain event catalogs, alerts, thresholds, and remediation actions.\n* Impleme",
-    "vikas_score": 23,
-    "vikas_fit": {
-      "band": "Poor fit",
-      "reasons": [
-        "Posting asks for skills in the profile: AWS, Azure.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Kubernetes"
-      ]
-    },
-    "diksha_score": 75,
-    "diksha_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title matches a target role: “Site Reliability Engineer”.",
-        "Seniority fits (Specialist).",
-        "Posting asks for skills in the profile: Automation.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": []
-    },
-    "status": "new",
-    "scanned_date": "2026-11-20"
   }
 ]
