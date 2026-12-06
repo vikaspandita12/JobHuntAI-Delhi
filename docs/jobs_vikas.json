@@ -123,6 +123,45 @@
     "scanned_date": "2026-11-16"
   },
   {
+    "job_id": "hml_https://himalayas.app/companies/matrix-global/jobs/director-of-security-engineering-operations-resilience",
+    "title": "Director of Security Engineering, Operations & Resilience",
+    "company": "Matrix Global",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-05",
+    "url": "https://himalayas.app/companies/matrix-global/jobs/director-of-security-engineering-operations-resilience?utm_source=api",
+    "source": "Himalayas",
+    "description": "Description  Working houres - EST     Reports To:   Vice President, Information Security   Department:   Information Security   Position Level:   Director  Position Overview  We are seeking an experienced   Director of Security Engineering, Operations & Resilience   to lead the technical aspects of our organization's information security program.  This role will be responsible for strengthening cybersecurity capabilities, enhancing threat detection and response, and ensuring the resilience of critical business systems across digital, enterprise, and distributed operational environments.  The ideal candidate will bring a combination of   hands-on cybersecurity expertise, strategic leadership, incident response experience, and strong stakeholder management skills  .  Working closely with internal technology teams and managed security service providers, the Director will lead technical investigations, drive security improvements, and ensure effective remediation of identified risks.  Key Responsibilities    1. Security Operations & Incident Response    \n Lead security monitoring, threat detection, and incident response activities across critical business systems. \n Direct technical security investigations and coordinate incident containment, recovery, and remediation. \n Collaborate with technology teams and managed security partners to ensure timely resolution of security incidents. \n Establish and maintain effective incident response procedures, escalation protocols, and follow",
+    "vikas_score": 92,
+    "vikas_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Seniority fits (Director).",
+        "Posting asks for skills in the profile: SIEM, EDR, Incident Response, Cloud Security, Wiz.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "Business Continuity"
+      ]
+    },
+    "diksha_score": 22,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Posting asks for skills in the profile: Automation, IAM, Monitoring.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-06"
+  },
+  {
     "job_id": "fh_head-information-security-grc-data-privacy-hindusthan-engine",
     "title": "Head - Information Security/GRC & Data Privacy",
     "company": "Hindusthan Engineering & Industries",
@@ -910,7 +949,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "jcy_167456",
@@ -951,7 +990,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "jcy_167462",
@@ -992,7 +1031,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "jcy_167470",
@@ -1033,7 +1072,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "jcy_167473",
@@ -1074,7 +1113,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "jcy_167475",
@@ -1115,7 +1154,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "jcy_167478",
@@ -1156,7 +1195,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "jcy_167481",
@@ -1197,7 +1236,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1350,7 +1389,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -2948,45 +2987,6 @@
     "scanned_date": "2026-11-09"
   },
   {
-    "job_id": "hml_https://himalayas.app/companies/appviewx/jobs/senior-ai-security-researcher",
-    "title": "Senior AI Security Researcher",
-    "company": "AppViewX",
-    "location": "Remote (India)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-04",
-    "url": "https://himalayas.app/companies/appviewx/jobs/senior-ai-security-researcher?utm_source=api",
-    "source": "Himalayas",
-    "description": "“The only machine and agent identity security company built for the AI and quantum era.”   We are seeking a highly skilled AI Security Researcher to spearhead advanced technical research for  AppViewX ’s Agent Identity Security platform. This role emphasizes AI agents, Agentic AI frameworks, MCP and emerging agent protocols, LLM security, AI identity, tool security, supply chain risks, prompt/context security, and AI governance.  In this position, you will engage in hands-on research, develop proof-of-concepts, analyze attack methodologies, assess security standards, and translate your findings into actionable recommendations that will influence product strategy. We are particularly interested in candidates who can transition from research to experimentation, resulting in tangible security outcomes.  Core must-haves  \n  4+ years of cybersecurity experience in security research, appsec, cloud security, offensive security, identity security, or vulnerability research.  \n  Demonstrated research experience in AI/ML security, LLM security, Agentic AI security, or related emerging cybersecurity areas.  \n  Strong understanding of LLMs, AI agents, Agentic AI frameworks, RAG, tools/functions, memory, context management, AI gateways, and model APIs.  \n  Hands-on knowledge of MCP and emerging AI/agent protocols, including building clients, servers, integrations, attack scenarios, and security PoCs.  \n  Strong understanding of AI attack techniques like prompt injection, tool poisoning, d",
-    "vikas_score": 66,
-    "vikas_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: AI Governance, LLM Security, Cloud Security, IAM, API Security.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Python"
-      ]
-    },
-    "diksha_score": 48,
-    "diksha_fit": {
-      "band": "Poor fit",
-      "reasons": [
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: Automation, IAM, RBAC, Containers.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-05"
-  },
-  {
     "job_id": "fh_cloud-security-madhya-pradesh-mobileprogramming-lliebv2e",
     "title": "Cloud Security (Madhya Pradesh)",
     "company": "Mobileprogramming",
@@ -3153,7 +3153,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -3197,7 +3197,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -3351,7 +3351,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -3548,6 +3548,43 @@
     "scanned_date": "2026-11-09"
   },
   {
+    "job_id": "hml_https://himalayas.app/companies/appviewx/jobs/senior-ai-security-researcher",
+    "title": "Senior AI Security Researcher",
+    "company": "AppViewX",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-04",
+    "url": "https://himalayas.app/companies/appviewx/jobs/senior-ai-security-researcher?utm_source=api",
+    "source": "Himalayas",
+    "description": "“The only machine and agent identity security company built for the AI and quantum era.”   We are seeking a highly skilled AI Security Researcher to spearhead advanced technical research for  AppViewX ’s Agent Identity Security platform. This role emphasizes AI agents, Agentic AI frameworks, MCP and emerging agent protocols, LLM security, AI identity, tool security, supply chain risks, prompt/context security, and AI governance.  In this position, you will engage in hands-on research, develop proof-of-concepts, analyze attack methodologies, assess security standards, and translate your findings into actionable recommendations that will influence product strategy. We are particularly interested in candidates who can transition from research to experimentation, resulting in tangible security outcomes.  Core must-haves  \n  4+ years of cybersecurity experience in security research, appsec, cloud security, offensive security, identity security, or vulnerability research.  \n  Demonstrated research experience in AI/ML security, LLM security, Agentic AI security, or related emerging cybersecurity areas.  \n  Strong understanding of LLMs, AI agents, Agentic AI frameworks, RAG, tools/functions, memory, context management, AI gateways, and model APIs.  \n  Hands-on knowledge of MCP and emerging AI/agent protocols, including building clients, servers, integrations, attack scenarios, and security PoCs.  \n  Strong understanding of AI attack techniques like prompt injection, tool poisoning, d",
+    "vikas_score": 60,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: AI Governance, LLM Security, Cloud Security.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 48,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: Automation, IAM, RBAC, Containers.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "Python"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-05"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/highlevel/jobs/director-cloud-infrastructure",
     "title": "Director, Cloud Infrastructure",
     "company": "HighLevel",
@@ -3588,6 +3625,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-05"
+    "scanned_date": "2026-12-06"
   }
 ]
