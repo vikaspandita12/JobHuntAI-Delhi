@@ -123,43 +123,47 @@
     "scanned_date": "2026-11-16"
   },
   {
-    "job_id": "hml_https://himalayas.app/companies/matrix-global/jobs/director-of-security-engineering-operations-resilience",
-    "title": "Director of Security Engineering, Operations & Resilience",
-    "company": "Matrix Global",
+    "job_id": "hml_https://himalayas.app/companies/mondelez-international/jobs/information-security-architect-1798306024",
+    "title": "Information Security Architect",
+    "company": "Mondelēz International",
     "location": "Remote (India)",
     "salary": "Not disclosed",
-    "posted_date": "2026-12-05",
-    "url": "https://himalayas.app/companies/matrix-global/jobs/director-of-security-engineering-operations-resilience?utm_source=api",
+    "posted_date": "2026-12-06",
+    "url": "https://himalayas.app/companies/mondelez-international/jobs/information-security-architect-1798306024?utm_source=api",
     "source": "Himalayas",
-    "description": "Description  Working houres - EST     Reports To:   Vice President, Information Security   Department:   Information Security   Position Level:   Director  Position Overview  We are seeking an experienced   Director of Security Engineering, Operations & Resilience   to lead the technical aspects of our organization's information security program.  This role will be responsible for strengthening cybersecurity capabilities, enhancing threat detection and response, and ensuring the resilience of critical business systems across digital, enterprise, and distributed operational environments.  The ideal candidate will bring a combination of   hands-on cybersecurity expertise, strategic leadership, incident response experience, and strong stakeholder management skills  .  Working closely with internal technology teams and managed security service providers, the Director will lead technical investigations, drive security improvements, and ensure effective remediation of identified risks.  Key Responsibilities    1. Security Operations & Incident Response    \n Lead security monitoring, threat detection, and incident response activities across critical business systems. \n Direct technical security investigations and coordinate incident containment, recovery, and remediation. \n Collaborate with technology teams and managed security partners to ensure timely resolution of security incidents. \n Establish and maintain effective incident response procedures, escalation protocols, and follow",
-    "vikas_score": 92,
+    "description": "Job Description   Are You Ready to Make It Happen at  Mondelēz International ?     Join our Mission to Lead the Future of Snacking. Make It Uniquely Yours.    You work with the information security team as a competent and experienced information security and compliance leader.   How you will contribute   You will evaluate information security risks in accordance with internal policies and industry best practices, and define the requirements for safeguarding  Mondelēz International 's information and IT assets. You will also keep business stakeholders apprised on the overall security and compliance roadmap, provide training on information security to appropriate teams, and develop security strategies, architectures and roadmaps across process and technologies.   What you will bring   A desire to drive your future and accelerate your career. You will bring experience and knowledge in:  \n Information security, compliance and risk management \n Understanding security solutions and their applicability to  Mondelēz International \n \n Developing security strategies, awareness campaigns, policies/standards, and governance \n Communicating effectively with technical specialists, leaders and peers \n Commercially astute \n Leadership and people management skills \n   Job Summary    The Security Architect is a technical individual contributor within Program & Security Operations Management (PSOM), responsible for defining and maintaining enterprise security reference architectures and standar",
+    "vikas_score": 93,
     "vikas_fit": {
       "band": "Excellent fit",
       "reasons": [
-        "Title is in the right field (Security).",
-        "Seniority fits (Director).",
-        "Posting asks for skills in the profile: SIEM, EDR, Incident Response, Cloud Security, Wiz.",
+        "Title matches a target role: “Security Architect”.",
+        "Posting asks for skills in the profile: SAST, DAST, Vulnerability Management, Cloud Security, AWS.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
+        "GDPR",
+        "NIST CSF",
+        "Python",
         "Business Continuity"
       ]
     },
-    "diksha_score": 22,
+    "diksha_score": 57,
     "diksha_fit": {
-      "band": "Poor fit",
+      "band": "Possible fit",
       "reasons": [
-        "Posting asks for skills in the profile: Automation, IAM, Monitoring.",
+        "Seniority fits (Architect).",
+        "Posting asks for skills in the profile: AWS, Terraform, Automation, IAM, CI/CD.",
         "Remote: workable from Delhi."
       ],
-      "red_flags": [
-        "A stretch: the title is a step or two above Deputy Manager."
-      ],
-      "gaps": []
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "Python"
+      ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "fh_head-information-security-grc-data-privacy-hindusthan-engine",
@@ -949,7 +953,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "jcy_167456",
@@ -990,7 +994,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "jcy_167462",
@@ -1031,7 +1035,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "jcy_167470",
@@ -1072,7 +1076,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "jcy_167473",
@@ -1113,7 +1117,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "jcy_167475",
@@ -1154,7 +1158,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "jcy_167478",
@@ -1195,7 +1199,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "jcy_167481",
@@ -1236,7 +1240,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1355,6 +1359,43 @@
     "scanned_date": "2026-12-03"
   },
   {
+    "job_id": "hml_https://himalayas.app/companies/matrix-global/jobs/director-of-security-engineering-operations-resilience",
+    "title": "Director of Security Engineering, Operations & Resilience",
+    "company": "Matrix Global",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-05",
+    "url": "https://himalayas.app/companies/matrix-global/jobs/director-of-security-engineering-operations-resilience?utm_source=api",
+    "source": "Himalayas",
+    "description": "Description  Working houres - EST     Reports To:   Vice President, Information Security   Department:   Information Security   Position Level:   Director  Position Overview  We are seeking an experienced   Director of Security Engineering, Operations & Resilience   to lead the technical aspects of our organization's information security program.  This role will be responsible for strengthening cybersecurity capabilities, enhancing threat detection and response, and ensuring the resilience of critical business systems across digital, enterprise, and distributed operational environments.  The ideal candidate will bring a combination of   hands-on cybersecurity expertise, strategic leadership, incident response experience, and strong stakeholder management skills  .  Working closely with internal technology teams and managed security service providers, the Director will lead technical investigations, drive security improvements, and ensure effective remediation of identified risks.  Key Responsibilities    1. Security Operations & Incident Response    \n Lead security monitoring, threat detection, and incident response activities across critical business systems. \n Direct technical security investigations and coordinate incident containment, recovery, and remediation. \n Collaborate with technology teams and managed security partners to ensure timely resolution of security incidents. \n Establish and maintain effective incident response procedures, escalation protocols, and follow",
+    "vikas_score": 73,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Seniority fits (Director).",
+        "Posting asks for skills in the profile: Incident Response.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 22,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Posting asks for skills in the profile: Automation, IAM, Monitoring.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-06"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/highlevel/jobs/lead-security-engineer-penetration-testing-ai-security",
     "title": "Lead Security Engineer - Penetration Testing & AI Security",
     "company": "HighLevel",
@@ -1389,7 +1430,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -3153,7 +3194,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -3197,7 +3238,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -3351,7 +3392,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -3625,6 +3666,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-06"
+    "scanned_date": "2026-12-07"
   }
 ]
