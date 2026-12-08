@@ -123,49 +123,6 @@
     "scanned_date": "2026-11-16"
   },
   {
-    "job_id": "hml_https://himalayas.app/companies/mondelez-international/jobs/information-security-architect-1798306024",
-    "title": "Information Security Architect",
-    "company": "Mondelēz International",
-    "location": "Remote (India)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-06",
-    "url": "https://himalayas.app/companies/mondelez-international/jobs/information-security-architect-1798306024?utm_source=api",
-    "source": "Himalayas",
-    "description": "Job Description   Are You Ready to Make It Happen at  Mondelēz International ?     Join our Mission to Lead the Future of Snacking. Make It Uniquely Yours.    You work with the information security team as a competent and experienced information security and compliance leader.   How you will contribute   You will evaluate information security risks in accordance with internal policies and industry best practices, and define the requirements for safeguarding  Mondelēz International 's information and IT assets. You will also keep business stakeholders apprised on the overall security and compliance roadmap, provide training on information security to appropriate teams, and develop security strategies, architectures and roadmaps across process and technologies.   What you will bring   A desire to drive your future and accelerate your career. You will bring experience and knowledge in:  \n Information security, compliance and risk management \n Understanding security solutions and their applicability to  Mondelēz International \n \n Developing security strategies, awareness campaigns, policies/standards, and governance \n Communicating effectively with technical specialists, leaders and peers \n Commercially astute \n Leadership and people management skills \n   Job Summary    The Security Architect is a technical individual contributor within Program & Security Operations Management (PSOM), responsible for defining and maintaining enterprise security reference architectures and standar",
-    "vikas_score": 93,
-    "vikas_fit": {
-      "band": "Excellent fit",
-      "reasons": [
-        "Title matches a target role: “Security Architect”.",
-        "Posting asks for skills in the profile: SAST, DAST, Vulnerability Management, Cloud Security, AWS.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GDPR",
-        "NIST CSF",
-        "Python",
-        "Business Continuity"
-      ]
-    },
-    "diksha_score": 57,
-    "diksha_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Seniority fits (Architect).",
-        "Posting asks for skills in the profile: AWS, Terraform, Automation, IAM, CI/CD.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-07"
-  },
-  {
     "job_id": "fh_head-information-security-grc-data-privacy-hindusthan-engine",
     "title": "Head - Information Security/GRC & Data Privacy",
     "company": "Hindusthan Engineering & Industries",
@@ -915,170 +872,6 @@
     "scanned_date": "2026-11-19"
   },
   {
-    "job_id": "jcy_166983",
-    "title": "Security Lead (Remote - Portugal)",
-    "company": "EverAI",
-    "location": "Remote (Portugal)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-04",
-    "url": "https://jobicy.com/jobs/166983-security-lead-remote-portugal-2",
-    "source": "Jobicy",
-    "description": "Our Vision & Products \n   🚀  EverAI  — Building the Future of AI Companionship   \n  One of the Top Largest & Fastest-Growing AI Companies in the World  \n  60 Million Users in 3 years — Help Us Reach 100M first, 500M next  \n\n At  EverAI , we’re shaping what it means to connect with AI. With  60 million users and counting , we're not just building products — we're creating entirely new categories. \n Our flagship product is the  world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is  safe, ethical, and human-first . \n  And we’re only just getting started!  \n\n Our Team \n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. \n\n  Alexis Soulopoulos  [CEO] \n  • 10+ years in Tech Executive Leadership  \n  • Co-Founder Mad Paws Holdings (from 0 to IPO)  \n  • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23  \n\n  Michael Monin  [Co-founder & CTO] \n  • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM  \n  • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands)  \n\n  Thomas Lacroix  [Co-founder & CMO] \n  • 8+ years in Customer Acquisition & E-commerce Growth  \n  • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue)  \n\n  M",
-    "vikas_score": 75,
-    "vikas_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: LLM Security, Incident Response, Vulnerability Management, Cloud Security, GCP.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Kubernetes",
-        "Python"
-      ]
-    },
-    "diksha_score": 60,
-    "diksha_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Seniority fits (Lead).",
-        "Posting asks for skills in the profile: Bash, Scripting, Automation, Kubernetes, DevOps.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-07"
-  },
-  {
-    "job_id": "jcy_167456",
-    "title": "Security Lead (Remote - Italy)",
-    "company": "EverAI",
-    "location": "Remote (Italy)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-04",
-    "url": "https://jobicy.com/jobs/167456-security-lead-remote-italy-2",
-    "source": "Jobicy",
-    "description": "Our Vision & Products \n   🚀  EverAI  — Building the Future of AI Companionship   \n  One of the Top Largest & Fastest-Growing AI Companies in the World  \n  60 Million Users in 3 years — Help Us Reach 100M first, 500M next  \n\n At  EverAI , we’re shaping what it means to connect with AI. With  60 million users and counting , we're not just building products — we're creating entirely new categories. \n Our flagship product is the  world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is  safe, ethical, and human-first . \n  And we’re only just getting started!  \n\n Our Team \n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. \n\n  Alexis Soulopoulos  [CEO] \n  • 10+ years in Tech Executive Leadership  \n  • Co-Founder Mad Paws Holdings (from 0 to IPO)  \n  • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23  \n\n  Michael Monin  [Co-founder & CTO] \n  • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM  \n  • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands)  \n\n  Thomas Lacroix  [Co-founder & CMO] \n  • 8+ years in Customer Acquisition & E-commerce Growth  \n  • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue)  \n\n  M",
-    "vikas_score": 75,
-    "vikas_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: LLM Security, Incident Response, Vulnerability Management, Cloud Security, GCP.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Kubernetes",
-        "Python"
-      ]
-    },
-    "diksha_score": 60,
-    "diksha_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Seniority fits (Lead).",
-        "Posting asks for skills in the profile: Bash, Scripting, Automation, Kubernetes, DevOps.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-07"
-  },
-  {
-    "job_id": "jcy_167462",
-    "title": "Security Lead (Remote - Austria)",
-    "company": "EverAI",
-    "location": "Remote (Austria)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-04",
-    "url": "https://jobicy.com/jobs/167462-security-lead-remote-austria",
-    "source": "Jobicy",
-    "description": "Our Vision & Products \n   🚀  EverAI  — Building the Future of AI Companionship   \n  One of the Top Largest & Fastest-Growing AI Companies in the World  \n  60 Million Users in 3 years — Help Us Reach 100M first, 500M next  \n\n At  EverAI , we’re shaping what it means to connect with AI. With  60 million users and counting , we're not just building products — we're creating entirely new categories. \n Our flagship product is the  world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is  safe, ethical, and human-first . \n  And we’re only just getting started!  \n\n Our Team \n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. \n\n  Alexis Soulopoulos  [CEO] \n  • 10+ years in Tech Executive Leadership  \n  • Co-Founder Mad Paws Holdings (from 0 to IPO)  \n  • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23  \n\n  Michael Monin  [Co-founder & CTO] \n  • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM  \n  • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands)  \n\n  Thomas Lacroix  [Co-founder & CMO] \n  • 8+ years in Customer Acquisition & E-commerce Growth  \n  • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue)  \n\n  M",
-    "vikas_score": 75,
-    "vikas_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: LLM Security, Incident Response, Vulnerability Management, Cloud Security, GCP.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Kubernetes",
-        "Python"
-      ]
-    },
-    "diksha_score": 60,
-    "diksha_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Seniority fits (Lead).",
-        "Posting asks for skills in the profile: Bash, Scripting, Automation, Kubernetes, DevOps.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-07"
-  },
-  {
-    "job_id": "jcy_167470",
-    "title": "Security Lead (Remote - Slovakia)",
-    "company": "EverAI",
-    "location": "Remote (Slovakia)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-04",
-    "url": "https://jobicy.com/jobs/167470-security-lead-remote-slovakia-2",
-    "source": "Jobicy",
-    "description": "Our Vision & Products \n   🚀  EverAI  — Building the Future of AI Companionship   \n  One of the Top Largest & Fastest-Growing AI Companies in the World  \n  60 Million Users in 3 years — Help Us Reach 100M first, 500M next  \n\n At  EverAI , we’re shaping what it means to connect with AI. With  60 million users and counting , we're not just building products — we're creating entirely new categories. \n Our flagship product is the  world’s largest AI companionship platform , redefining relationships for millions. It is governed by our proprietary moderation system, EverGuard — an internal AI designed to ensure everything we build is  safe, ethical, and human-first . \n  And we’re only just getting started!  \n\n Our Team \n We are an enthusiastic, passionate and hardworking team of ≈ 100 people. Our founding team has strong entrepreneurial experience building and scaling web products from 0 to IPO. \n\n  Alexis Soulopoulos  [CEO] \n  • 10+ years in Tech Executive Leadership  \n  • Co-Founder Mad Paws Holdings (from 0 to IPO)  \n  • Forbes 30 under 30 + Deloitte TechFast50 ’22 & ‘23  \n\n  Michael Monin  [Co-founder & CTO] \n  • 10+ years as CTO / COO (web2/web3), 3 years in AI/LLM  \n  • Serial-entrepreneur: MTK Digital (exited / 0->$20m revenue) and Zipchat (AI Chatbot for E-commerce brands)  \n\n  Thomas Lacroix  [Co-founder & CMO] \n  • 8+ years in Customer Acquisition & E-commerce Growth  \n  • Serial-entrepreneur: Curatible (sold to Blackstone) and MTK Digital (exited / 0->$20m revenue)  \n\n  M",
-    "vikas_score": 75,
-    "vikas_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: LLM Security, Incident Response, Vulnerability Management, Cloud Security, GCP.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Kubernetes",
-        "Python"
-      ]
-    },
-    "diksha_score": 60,
-    "diksha_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Seniority fits (Lead).",
-        "Posting asks for skills in the profile: Bash, Scripting, Automation, Kubernetes, DevOps.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-07"
-  },
-  {
     "job_id": "jcy_167473",
     "title": "Security Lead (Remote - Romania)",
     "company": "EverAI",
@@ -1117,7 +910,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-07"
+    "scanned_date": "2026-12-08"
   },
   {
     "job_id": "jcy_167475",
@@ -1158,7 +951,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-07"
+    "scanned_date": "2026-12-08"
   },
   {
     "job_id": "jcy_167478",
@@ -1199,7 +992,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-07"
+    "scanned_date": "2026-12-08"
   },
   {
     "job_id": "jcy_167481",
@@ -1240,7 +1033,92 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-07"
+    "scanned_date": "2026-12-08"
+  },
+  {
+    "job_id": "jcy_167909",
+    "title": "Senior Security Engineer - Blue Team",
+    "company": "Loadsmart",
+    "location": "Remote (Brazil)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-07",
+    "url": "https://jobicy.com/jobs/167909-senior-security-engineer-blue-team",
+    "source": "Jobicy",
+    "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY?  \n  Loadsmart  is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! \n We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more with less. \n With headquarters in Chicago and a globally distributed remote team, Loadsmart continues to attract top talent committed to driving meaningful change. We seek professionals who embody our core values: curiosity, clarity, results, commitment, and teamwork. \n\n In this role, you will lead our response to security incidents and help strengthen our defensive security program. We are seeking an experienced, goal-driven Senior Security Engineer who thrives in a dynamic and fast-paced global company. As the second engineer on our Blue Team, you will partner with our current Blue Team engineer and with engineering squads across product and platform engineering to detect threats early, respond fast, and keep our applications and infrastructure safe and compliant. \n  DEPARTMENT:  Engineering \n  LOCATION:  Remote anywhere in Brazil \n WHAT YOU GET TO DO: \n \n \n Lead security incidents end-to-end: triage, containment, eradication, recovery, stakeholder communication and post-incident review. \n \n \n Own and evolve our incident response process: playbooks, severity model, on-call practices and tabletop",
+    "vikas_score": 75,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: SIEM, Incident Response, MITRE ATT&CK, Cloud Security, AWS.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "Kubernetes",
+        "Python",
+        "Forensics"
+      ]
+    },
+    "diksha_score": 57,
+    "diksha_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: AWS, Terraform, Bash, IAM, Kubernetes.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "Python",
+        "Datadog"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-08"
+  },
+  {
+    "job_id": "rok_1138681",
+    "title": "Senior Security Engineer AI and Cloud",
+    "company": "SimSpace Corporation",
+    "location": "Remote (worldwide)",
+    "salary": "110000",
+    "posted_date": "2026-12-06",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+    "source": "RemoteOK",
+    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
+    "vikas_score": 75,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "SOC 2",
+        "Kubernetes"
+      ]
+    },
+    "diksha_score": 92,
+    "diksha_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "VMware",
+        "Networking"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-08"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1430,7 +1308,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-12-07"
+    "scanned_date": "2026-12-08"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -2188,6 +2066,43 @@
     },
     "status": "new",
     "scanned_date": "2026-12-05"
+  },
+  {
+    "job_id": "hml_https://himalayas.app/companies/mondelez-international/jobs/information-security-architect-1798306024",
+    "title": "Information Security Architect",
+    "company": "Mondelēz International",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-06",
+    "url": "https://himalayas.app/companies/mondelez-international/jobs/information-security-architect-1798306024?utm_source=api",
+    "source": "Himalayas",
+    "description": "Job Description   Are You Ready to Make It Happen at  Mondelēz International ?     Join our Mission to Lead the Future of Snacking. Make It Uniquely Yours.    You work with the information security team as a competent and experienced information security and compliance leader.   How you will contribute   You will evaluate information security risks in accordance with internal policies and industry best practices, and define the requirements for safeguarding  Mondelēz International 's information and IT assets. You will also keep business stakeholders apprised on the overall security and compliance roadmap, provide training on information security to appropriate teams, and develop security strategies, architectures and roadmaps across process and technologies.   What you will bring   A desire to drive your future and accelerate your career. You will bring experience and knowledge in:  \n Information security, compliance and risk management \n Understanding security solutions and their applicability to  Mondelēz International \n \n Developing security strategies, awareness campaigns, policies/standards, and governance \n Communicating effectively with technical specialists, leaders and peers \n Commercially astute \n Leadership and people management skills \n   Job Summary    The Security Architect is a technical individual contributor within Program & Security Operations Management (PSOM), responsible for defining and maintaining enterprise security reference architectures and standar",
+    "vikas_score": 69,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title matches a target role: “Security Architect”.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 57,
+    "diksha_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Seniority fits (Architect).",
+        "Posting asks for skills in the profile: AWS, Terraform, Automation, IAM, CI/CD.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "Python"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "fh_senior-siem-engineer-information-security-incedo-technology-",
@@ -3194,7 +3109,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-07"
+    "scanned_date": "2026-12-08"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -3238,7 +3153,53 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-07"
+    "scanned_date": "2026-12-08"
+  },
+  {
+    "job_id": "hml_https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer",
+    "title": "Cloud DevSecOps Engineer",
+    "company": "Zact",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-11-19",
+    "url": "https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer?utm_source=api",
+    "source": "Himalayas",
+    "description": "Zact  is a leading fintech innovator specializing in cutting-edge payments apps. We are currently expanding our team and looking to hire a Cloud DevSecOps Engineer to champion our \"shift-left\" security initiatives. This is an exciting opportunity to embed security seamlessly into our infrastructure systems, leveraging cloud technologies and automated security practices to build resilient, compliant, and highly secure solutions. \n Where You Are \n We are a fully remote company with a focus on hiring in India. While we embrace a remote-first culture, time zones will be an important consideration for collaboration. Some flexibility for overlapping hours with EU/US team leads is expected. \n What You'll Do \n \n Integrate and automate security controls directly into CI/CD pipelines, ensuring continuous vulnerability scanning, code analysis, and secure software delivery. \n Design, implement, and maintain secure Infrastructure as Code across multiple environments, primarily focusing on Google Cloud (GCP). \n Drive compliance and continuous auditing, acting as the primary technical point of contact for automated and manual evidence collection, with a heavy focus on PCI-DSS and supporting SOC 2 requirements. \n Manage and enforce Identity and Access Management (IAM), network security policies, and encryption standards across all cloud environments. \n Conduct continuous infrastructure security monitoring, threat modeling, and automated compliance auditing using tools like GCP Security Comma",
+    "vikas_score": 65,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (DevSecOps).",
+        "Posting asks for skills in the profile: DevSecOps, SAST, DAST, CSPM, Cloud Security.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [
+        "This reads as an individual-contributor role well below 14 years of security leadership."
+      ],
+      "gaps": [
+        "SOC 2",
+        "Kubernetes",
+        "Python"
+      ]
+    },
+    "diksha_score": 75,
+    "diksha_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Posting asks for skills in the profile: Terraform, IaC, Bash, Scripting, Automation.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "Helm",
+        "Python",
+        "Networking"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-08"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -3352,47 +3313,6 @@
     },
     "status": "new",
     "scanned_date": "2026-11-24"
-  },
-  {
-    "job_id": "jcy_158725",
-    "title": "Senior Enterprise Security Engineer",
-    "company": "Tenable",
-    "location": "Remote (Denmark)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-04",
-    "url": "https://jobicy.com/jobs/158725-senior-enterprise-security-engineer",
-    "source": "Jobicy",
-    "description": "Who is Tenable?  \n Tenable® is the Exposure Management company. Over 40,000 organizations around the globe rely on Tenable to understand and reduce cyber risk. Our global employees support 65 percent of the Fortune 500, 50 percent of the Global 2000, and large government agencies. Come be part of our journey! \n  What makes Tenable such a great place to work?  \n Ask a member of our team and they’ll answer, “Our people!” We work together to build and innovate best-in-class cybersecurity solutions for our customers; all while creating a culture of belonging, respect, and excellence where we can be our best selves. When you’re part of our #OneTenable team, you can expect to partner with some of the most talented and passionate people in the industry, and have the support and resources you need to do work that truly matters. We deliver results that exceed expectations and we win together! \n  Your Role:  \n At Tenable, we seek a passionate and skilled Presales Security Engineer covering Denmark and Norway to join our team. In this role, you’ll be crucial in driving sales success and enhancing our customers' experience through your technical expertise. You'll work alongside Sales Representatives and a talented team to set Tenable apart from the competition, build lasting customer relationships, and create enthusiastic advocates for our solutions. You must speak  Fluent/Native Danish and English.  \n  What You'll Do:  \n \n  Deliver Technical Excellence:  Present technical demonstrations",
-    "vikas_score": 63,
-    "vikas_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: AWS, Azure, GCP, PAM.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "CISSP",
-        "Python"
-      ]
-    },
-    "diksha_score": 54,
-    "diksha_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Scripting, Docker, DevOps.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-07"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -3666,6 +3586,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-07"
+    "scanned_date": "2026-12-08"
   }
 ]
