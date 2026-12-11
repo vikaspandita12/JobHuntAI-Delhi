@@ -949,47 +949,44 @@
     "scanned_date": "2026-11-19"
   },
   {
-    "job_id": "rok_1138681",
-    "title": "Senior Security Engineer AI and Cloud",
-    "company": "SimSpace Corporation",
-    "location": "Remote (worldwide)",
-    "salary": "110000",
-    "posted_date": "2026-12-06",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-    "source": "RemoteOK",
-    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
+    "job_id": "jcy_168395",
+    "title": "Cyber Incident Response Manager",
+    "company": "Fever",
+    "location": "Remote (Spain)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-10",
+    "url": "https://jobicy.com/jobs/168395-cyber-incident-response-manager",
+    "source": "Jobicy",
+    "description": "Hey there!  We’re  Fever , the world’s leading tech platform for culture and live entertainment. \n Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment.  \n Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences.  \n Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right?  \n To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! \n Ready to be part of the experience?  \n Now, let’s discuss this role and what you will do to help achieve Fever’s mission. \n  About the role:  \n This role will be focused on understanding and reducing the security risk of Fever's cloud infrastructure and data. You will run technical risk assessments of our AWS environments, data platforms and new architectures, identify the weaknesses that could lead to a security incident or a data breach, and work with the owning teams until those risks are fixed. \n As part of the Cybersecurity team, you",
     "vikas_score": 75,
     "vikas_fit": {
       "band": "Good fit",
       "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
+        "Title is in the right field (Cyber).",
+        "Posting asks for skills in the profile: CNAPP, DSPM, Incident Response, Vulnerability Management, Cloud Security.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "SOC 2",
-        "Kubernetes"
+        "Python"
       ]
     },
-    "diksha_score": 92,
+    "diksha_score": 60,
     "diksha_fit": {
-      "band": "Excellent fit",
+      "band": "Possible fit",
       "reasons": [
-        "Title is in the right field (Cloud).",
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
+        "Seniority fits (Manager).",
+        "Posting asks for skills in the profile: AWS, Scripting, Automation, S3, IAM.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "GCP",
-        "VMware",
+        "Python",
         "Networking"
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-10"
+    "scanned_date": "2026-12-11"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1372,6 +1369,44 @@
     },
     "status": "new",
     "scanned_date": "2026-12-09"
+  },
+  {
+    "job_id": "li_d1d6c80055",
+    "title": "GRC-SAP-GRC-Executive Director",
+    "company": "EY",
+    "location": "Noida, Uttar Pradesh, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/grc-sap-grc-executive-director-at-ey-4497998206?position=11&pageNum=0&refId=JxICTo2zdtktTEJ4x9g%2Baw%3D%3D&trackingId=T7q%2BUCazn%2BVcaFtSM77DSg%3D%3D",
+    "description": "GRC-SAP-GRC-Executive Director at EY — Noida, Uttar Pradesh, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-09",
+    "suggested_profile": "vikas",
+    "vikas_score": 72,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (GRC).",
+        "Seniority fits (Director).",
+        "Posting asks for skills in the profile: GRC.",
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 0,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field.",
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-11"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/majesco/jobs/senior-lead-engineer-information-security",
@@ -3171,7 +3206,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-10"
+    "scanned_date": "2026-12-11"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -3215,7 +3250,53 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-10"
+    "scanned_date": "2026-12-11"
+  },
+  {
+    "job_id": "hml_https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer",
+    "title": "Cloud DevSecOps Engineer",
+    "company": "Zact",
+    "location": "Remote (India)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-11-19",
+    "url": "https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer?utm_source=api",
+    "source": "Himalayas",
+    "description": "Zact  is a leading fintech innovator specializing in cutting-edge payments apps. We are currently expanding our team and looking to hire a Cloud DevSecOps Engineer to champion our \"shift-left\" security initiatives. This is an exciting opportunity to embed security seamlessly into our infrastructure systems, leveraging cloud technologies and automated security practices to build resilient, compliant, and highly secure solutions. \n Where You Are \n We are a fully remote company with a focus on hiring in India. While we embrace a remote-first culture, time zones will be an important consideration for collaboration. Some flexibility for overlapping hours with EU/US team leads is expected. \n What You'll Do \n \n Integrate and automate security controls directly into CI/CD pipelines, ensuring continuous vulnerability scanning, code analysis, and secure software delivery. \n Design, implement, and maintain secure Infrastructure as Code across multiple environments, primarily focusing on Google Cloud (GCP). \n Drive compliance and continuous auditing, acting as the primary technical point of contact for automated and manual evidence collection, with a heavy focus on PCI-DSS and supporting SOC 2 requirements. \n Manage and enforce Identity and Access Management (IAM), network security policies, and encryption standards across all cloud environments. \n Conduct continuous infrastructure security monitoring, threat modeling, and automated compliance auditing using tools like GCP Security Comma",
+    "vikas_score": 65,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (DevSecOps).",
+        "Posting asks for skills in the profile: DevSecOps, SAST, DAST, CSPM, Cloud Security.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [
+        "This reads as an individual-contributor role well below 14 years of security leadership."
+      ],
+      "gaps": [
+        "SOC 2",
+        "Kubernetes",
+        "Python"
+      ]
+    },
+    "diksha_score": 75,
+    "diksha_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Posting asks for skills in the profile: Terraform, IaC, Bash, Scripting, Automation.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "Helm",
+        "Python",
+        "Networking"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-11"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -3602,6 +3683,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-10"
+    "scanned_date": "2026-12-11"
   }
 ]
