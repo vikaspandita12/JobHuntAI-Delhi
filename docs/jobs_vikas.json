@@ -986,7 +986,91 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-11"
+    "scanned_date": "2026-12-12"
+  },
+  {
+    "job_id": "jcy_168597",
+    "title": "Senior Application Security Engineer",
+    "company": "ShopFully",
+    "location": "Remote (Italy,  Spain)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-12",
+    "url": "https://jobicy.com/jobs/168597-senior-application-security-engineer-7",
+    "source": "Jobicy",
+    "description": "We are the platform turning browsing into shopping . We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. \n We help consumers save time and money while making smart shopping decisions, and we support retailers and brands in engaging customers from online research to in-store purchases. \n In 2024,  Shopfully  joined forces with the North American company  Flipp , creating a global leader in the sector. Together, we reach 400 million households and serve over 1,000 top retailers and brands across 27 markets, including Europe, Canada, the USA, Latin America, and Australia. \n Ready to  spark  your growth with us? \n  WHO WE LOOK FOR   🦄  \n We are looking for a seasoned, pragmatic  Senior Application Security Engineer  to own and evolve our Application Security program across a complex, multi-platform microservices and cloud environment. Reporting to the Director of Information Security / CISO, you will not just triage scanner alerts or act as a compliance bottleneck. \n Instead, you will serve as an embedded security advisor and force multiplier for our global engineering teams, integrating security seamlessly into the Secure Software Development Lifecycle (SSDLC) from the initial whiteboard design phase all the way to production. You will balance high-level strategic initiatives—such as AI governance, secrets management, and ASPM rollouts—with hands-on architectural reviews, threat modeling, and vulnerability pri",
+    "vikas_score": 75,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: AI Governance, SAST, DAST, Incident Response, AWS.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "SOC 2",
+        "GDPR",
+        "Python"
+      ]
+    },
+    "diksha_score": 45,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: AWS, IAM, CI/CD.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "Python"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-12"
+  },
+  {
+    "job_id": "rok_1138681",
+    "title": "Senior Security Engineer AI and Cloud",
+    "company": "SimSpace Corporation",
+    "location": "Remote (worldwide)",
+    "salary": "110000",
+    "posted_date": "2026-12-06",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+    "source": "RemoteOK",
+    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
+    "vikas_score": 75,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "SOC 2",
+        "Kubernetes"
+      ]
+    },
+    "diksha_score": 92,
+    "diksha_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "VMware",
+        "Networking"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-12"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -3206,7 +3290,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-11"
+    "scanned_date": "2026-12-12"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -3250,53 +3334,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-11"
-  },
-  {
-    "job_id": "hml_https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer",
-    "title": "Cloud DevSecOps Engineer",
-    "company": "Zact",
-    "location": "Remote (India)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-11-19",
-    "url": "https://himalayas.app/companies/zact/jobs/cloud-devsecops-engineer?utm_source=api",
-    "source": "Himalayas",
-    "description": "Zact  is a leading fintech innovator specializing in cutting-edge payments apps. We are currently expanding our team and looking to hire a Cloud DevSecOps Engineer to champion our \"shift-left\" security initiatives. This is an exciting opportunity to embed security seamlessly into our infrastructure systems, leveraging cloud technologies and automated security practices to build resilient, compliant, and highly secure solutions. \n Where You Are \n We are a fully remote company with a focus on hiring in India. While we embrace a remote-first culture, time zones will be an important consideration for collaboration. Some flexibility for overlapping hours with EU/US team leads is expected. \n What You'll Do \n \n Integrate and automate security controls directly into CI/CD pipelines, ensuring continuous vulnerability scanning, code analysis, and secure software delivery. \n Design, implement, and maintain secure Infrastructure as Code across multiple environments, primarily focusing on Google Cloud (GCP). \n Drive compliance and continuous auditing, acting as the primary technical point of contact for automated and manual evidence collection, with a heavy focus on PCI-DSS and supporting SOC 2 requirements. \n Manage and enforce Identity and Access Management (IAM), network security policies, and encryption standards across all cloud environments. \n Conduct continuous infrastructure security monitoring, threat modeling, and automated compliance auditing using tools like GCP Security Comma",
-    "vikas_score": 65,
-    "vikas_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Title is in the right field (DevSecOps).",
-        "Posting asks for skills in the profile: DevSecOps, SAST, DAST, CSPM, Cloud Security.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [
-        "This reads as an individual-contributor role well below 14 years of security leadership."
-      ],
-      "gaps": [
-        "SOC 2",
-        "Kubernetes",
-        "Python"
-      ]
-    },
-    "diksha_score": 75,
-    "diksha_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Cloud).",
-        "Posting asks for skills in the profile: Terraform, IaC, Bash, Scripting, Automation.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "Helm",
-        "Python",
-        "Networking"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-11"
+    "scanned_date": "2026-12-12"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -3683,6 +3721,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-11"
+    "scanned_date": "2026-12-12"
   }
 ]
