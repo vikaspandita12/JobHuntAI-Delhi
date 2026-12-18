@@ -1,9 +1,9 @@
 {
-  "last_scan": "2026-12-17 08:47 UTC",
-  "vikas_total": 104,
+  "last_scan": "2026-12-18 08:41 UTC",
+  "vikas_total": 106,
   "diksha_total": 300,
   "vikas_new_today": 8,
-  "diksha_new_today": 66,
+  "diksha_new_today": 43,
   "sources": {
     "FreeHire": {
       "fetched": 0,
@@ -11,8 +11,8 @@
       "error": null
     },
     "JobSpy": {
-      "fetched": 165,
-      "matched": 16,
+      "fetched": 155,
+      "matched": 13,
       "error": null
     },
     "JSearch": {
@@ -21,13 +21,13 @@
       "error": null
     },
     "HNHiring": {
-      "fetched": 9,
+      "fetched": 10,
       "matched": 1,
       "error": null
     },
     "RemoteBoards": {
-      "fetched": 222,
-      "matched": 35,
+      "fetched": 229,
+      "matched": 30,
       "error": null
     },
     "Adzuna": {
@@ -37,12 +37,12 @@
     },
     "RemoteOK": {
       "fetched": 29,
-      "matched": 1,
+      "matched": 2,
       "error": null
     },
     "LinkedIn": {
-      "fetched": 46,
-      "matched": 19,
+      "fetched": 0,
+      "matched": 0,
       "error": null
     }
   },
