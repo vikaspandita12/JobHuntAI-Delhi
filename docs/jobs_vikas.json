@@ -1024,6 +1024,43 @@
     "scanned_date": "2026-12-19"
   },
   {
+    "job_id": "li_f1f4663a54",
+    "title": "Director of Cyber Security (HITRUST & Healthcare)",
+    "company": "Impetus Career Consultants",
+    "location": "Gurugram, Haryana, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/director-of-cyber-security-hitrust-healthcare-at-impetus-career-consultants-4502841766?position=1&pageNum=0&refId=uOR5wklUU0nBTBaPZiBOlw%3D%3D&trackingId=nlNHYUR%2F%2BmKnG3V6ZGeqzA%3D%3D",
+    "description": "Director of Cyber Security (HITRUST & Healthcare) at Impetus Career Consultants — Gurugram, Haryana, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-21",
+    "suggested_profile": "vikas",
+    "vikas_score": 77,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “Director of Cybersecurity”.",
+        "Seniority fits (Director).",
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 0,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field.",
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-21"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/one-identity/jobs/principal-security-engineer-cloud-and-infrastructure-security",
     "title": "Principal Security Engineer Cloud and Infrastructure Security",
     "company": "One Identity",
@@ -1099,49 +1136,6 @@
     },
     "status": "new",
     "scanned_date": "2026-11-19"
-  },
-  {
-    "job_id": "rok_1138681",
-    "title": "Senior Security Engineer AI and Cloud",
-    "company": "SimSpace Corporation",
-    "location": "Remote (worldwide)",
-    "salary": "110000",
-    "posted_date": "2026-12-06",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-    "source": "RemoteOK",
-    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
-    "vikas_score": 75,
-    "vikas_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "SOC 2",
-        "Kubernetes"
-      ]
-    },
-    "diksha_score": 92,
-    "diksha_fit": {
-      "band": "Excellent fit",
-      "reasons": [
-        "Title is in the right field (Cloud).",
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "VMware",
-        "Networking"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-20"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1412,7 +1406,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-20"
+    "scanned_date": "2026-12-21"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -2128,48 +2122,43 @@
     "scanned_date": "2026-12-19"
   },
   {
-    "job_id": "jcy_162434",
-    "title": "Senior Security Engineer",
-    "company": "Caylent",
-    "location": "Remote (Brazil)",
+    "job_id": "jsp_naukri_nk-171126029698",
+    "title": "Cyber Security Manager",
+    "company": "Boutiqaat Services",
+    "location": "Delhi / NCR, Hyderabad, Bengaluru, India",
     "salary": "Not disclosed",
-    "posted_date": "2026-12-16",
-    "url": "https://jobicy.com/jobs/162434-senior-security-engineer-4",
-    "source": "Jobicy",
-    "description": "Caylent  is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and move AI from experimentation into production. \n Our capabilities span generative and agentic AI, cloud migration and modernization, cloud-native application development, data and analytics, DevOps, managed services, security and compliance, and customer experience transformation. At Caylent, our people always come first. \n We are a fully remote global company with employees in Canada, the United States and Latin America. We celebrate the culture of each of our team members and foster a community of technological curiosity. Come talk to us to learn more about what it means to be a Caylien! \n The Mission \n We are seeking a talented Security Engineer to join our growing Security team. The right candidate is someone who has a mix of AWS skills, networking familiarity, curiosity in emerging AI technologies, and a knack for tying it all together securely. ... Your mission will be helping improve Caylent’s security and compliance posture across AWS and various SaaS environments, improving our vulnerability management processes, and keeping Caylent safe against an onslaught of ever-evolving actor",
+    "posted_date": "2026-12-21",
+    "url": "https://www.naukri.com/job-listings-cyber-security-manager-boutiqaat-services-hyderabad-bengaluru-delhi-ncr-8-to-13-years-171126029698",
+    "source": "Naukri",
+    "via": "JobSpy",
+    "apply_email": "",
+    "description": "",
     "vikas_score": 70,
     "vikas_fit": {
       "band": "Good fit",
       "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: Incident Response, Vulnerability Management, AWS, NIST, Security Architecture.",
-        "Remote: workable from Delhi."
+        "Title matches a target role: “Cyber Security Manager”.",
+        "Based in Delhi NCR (Delhi / NCR, Hyderabad, Bengaluru, India).",
+        "Only the title was available; open the posting to confirm."
       ],
       "red_flags": [],
-      "gaps": [
-        "Kubernetes",
-        "Python"
-      ]
+      "gaps": []
     },
-    "diksha_score": 62,
+    "diksha_score": 25,
     "diksha_fit": {
-      "band": "Possible fit",
+      "band": "Poor fit",
       "reasons": [
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, IaC, Cloud Migration, PowerShell.",
-        "Remote: workable from Delhi."
+        "Seniority fits (Manager).",
+        "Based in Delhi NCR (Delhi / NCR, Hyderabad, Bengaluru, India).",
+        "Only the title was available; open the posting to confirm."
       ],
-      "red_flags": [],
-      "gaps": [
-        "EKS",
-        "Python",
-        "Java",
-        "Datadog",
-        "Networking"
-      ]
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-12-20"
+    "scanned_date": "2026-12-21"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/mashreq/jobs/manager-security-assurance-information-security-group-isg",
@@ -3616,6 +3605,43 @@
     "scanned_date": "2026-12-20"
   },
   {
+    "job_id": "li_545209c728",
+    "title": "Director of Global Security Engineering",
+    "company": "MongoDB",
+    "location": "Gurugram, Haryana, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/director-of-global-security-engineering-at-mongodb-4480542077?position=9&pageNum=0&refId=zmB46MFy6V8KXn0mb%2BgTfA%3D%3D&trackingId=eixRsl6aUZ23zSYYOVAAeg%3D%3D",
+    "description": "Director of Global Security Engineering at MongoDB — Gurugram, Haryana, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-20",
+    "suggested_profile": "vikas",
+    "vikas_score": 67,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Seniority fits (Director).",
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 0,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field.",
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-21"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/canonical/jobs/head-of-security-operations",
     "title": "Head of Security Operations",
     "company": "Canonical",
@@ -3818,7 +3844,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-20"
+    "scanned_date": "2026-12-21"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -3862,7 +3888,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-20"
+    "scanned_date": "2026-12-21"
   },
   {
     "job_id": "jsp_indeed_in-cfaf59843e530200",
@@ -3902,7 +3928,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-12-20"
+    "scanned_date": "2026-12-21"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -4289,6 +4315,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-20"
+    "scanned_date": "2026-12-21"
   }
 ]
