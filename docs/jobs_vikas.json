@@ -351,6 +351,44 @@
     "scanned_date": "2026-11-10"
   },
   {
+    "job_id": "li_dd9d1c5aa3",
+    "title": "Director - Information Security (SOC Operations)",
+    "company": "Seven N Half",
+    "location": "Gurugram, Haryana, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/director-information-security-soc-operations-at-seven-n-half-4503148344?position=2&pageNum=0&refId=S%2FJOELD%2BfDvsfjfqBnL7yw%3D%3D&trackingId=CRsr7wJbZwl15lqh8qv3WQ%3D%3D",
+    "description": "Director - Information Security (SOC Operations) at Seven N Half — Gurugram, Haryana, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-22",
+    "suggested_profile": "vikas",
+    "vikas_score": 82,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “Director Information Security”.",
+        "Seniority fits (Director).",
+        "Posting asks for skills in the profile: SOC Operations.",
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 0,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field.",
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-22"
+  },
+  {
     "job_id": "fh_chief-information-security-officer-consultant-knowledge-arti",
     "title": "Chief Information Security Officer Consultant",
     "company": "knowledge Artisan",
@@ -1138,6 +1176,49 @@
     "scanned_date": "2026-11-19"
   },
   {
+    "job_id": "rok_1138681",
+    "title": "Senior Security Engineer AI and Cloud",
+    "company": "SimSpace Corporation",
+    "location": "Remote (worldwide)",
+    "salary": "110000",
+    "posted_date": "2026-12-06",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+    "source": "RemoteOK",
+    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
+    "vikas_score": 75,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "SOC 2",
+        "Kubernetes"
+      ]
+    },
+    "diksha_score": 92,
+    "diksha_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "VMware",
+        "Networking"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-22"
+  },
+  {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
     "title": "Manager, Global IT Security Operations",
     "company": "Lonza",
@@ -1406,7 +1487,50 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-21"
+    "scanned_date": "2026-12-22"
+  },
+  {
+    "job_id": "jcy_156123",
+    "title": "Senior Product Security Engineer",
+    "company": "AlphaSense",
+    "location": "Remote (Ireland)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-22",
+    "url": "https://jobicy.com/jobs/156123-senior-product-security-engineer",
+    "source": "Jobicy",
+    "description": "About AlphaSense:   \n AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, and automate complex workflows with high-quality outputs. With AI solutions like Generative Search, Generative Grid, and Deep Research, AlphaSense delivers the clarity and depth professionals need to navigate complexity and obtain accurate, real-time information quickly. For more information, visit  www.alpha-sense.com . Come join us. \n  About the Role  \n We're looking for a Senior Product Security Engineer to lead the design and implementation of secure, scalable, and trustworthy products across AlphaSense's AI-native platform. You'll work closely with architects, engineering, and product teams to embed security by design throughout the software development lifecycle. \n This role sits at the intersection of AI/ML security, secure architecture, threat modeling, and customer-facing assurance — defining the standards, automation, and frameworks that enable secure, intelligent products at s",
+    "vikas_score": 73,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: LLM Security, DevSecOps, Secure SDLC, Cloud Security, ISO 27001.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "CISSP",
+        "SOC 2",
+        "Kubernetes",
+        "Python"
+      ]
+    },
+    "diksha_score": 57,
+    "diksha_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: Multi-Cloud, Automation, RBAC, Kubernetes, CI/CD.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "Python",
+        "Java"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-22"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -1709,6 +1833,43 @@
     },
     "status": "new",
     "scanned_date": "2026-11-13"
+  },
+  {
+    "job_id": "li_d24cb7c4f8",
+    "title": "Vice President - Information Security Operations",
+    "company": "SBI Card",
+    "location": "Gurugram, Haryana, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/vice-president-information-security-operations-at-sbi-card-4504595032?position=9&pageNum=0&refId=S%2FJOELD%2BfDvsfjfqBnL7yw%3D%3D&trackingId=VmDnKj3vlDbwJEfdmxIgTQ%3D%3D",
+    "description": "Vice President - Information Security Operations at SBI Card — Gurugram, Haryana, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-21",
+    "suggested_profile": "vikas",
+    "vikas_score": 71,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Seniority fits (Vice President).",
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 0,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (Gurugram, Haryana, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field.",
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-22"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/vrinda-international/jobs/security-architect",
@@ -2159,6 +2320,45 @@
     },
     "status": "new",
     "scanned_date": "2026-12-21"
+  },
+  {
+    "job_id": "jsp_naukri_nk-221226010700",
+    "title": "CYBER Security  LEAD",
+    "company": "TIE-UPS",
+    "location": "Delhi / NCR, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-22",
+    "url": "https://www.naukri.com/job-listings-cyber-security-lead-tie-ups-delhi-ncr-10-to-15-years-221226010700",
+    "source": "Naukri",
+    "via": "JobSpy",
+    "apply_email": "",
+    "description": "",
+    "vikas_score": 70,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “Cyber Security Lead”.",
+        "Based in Delhi NCR (Delhi / NCR, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 25,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Seniority fits (LEAD).",
+        "Based in Delhi NCR (Delhi / NCR, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-22"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/mashreq/jobs/manager-security-assurance-information-security-group-isg",
@@ -3642,6 +3842,46 @@
     "scanned_date": "2026-12-21"
   },
   {
+    "job_id": "jsp_linkedin_li-4504081102",
+    "title": "Head of Product Security",
+    "company": "Xloud Technologies",
+    "location": "New Delhi, Delhi, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-21",
+    "url": "https://www.linkedin.com/jobs/view/4504081102",
+    "source": "LinkedIn",
+    "via": "JobSpy",
+    "apply_email": "",
+    "description": "",
+    "vikas_score": 67,
+    "vikas_fit": {
+      "band": "Possible fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Seniority fits (Head).",
+        "Based in Delhi NCR (New Delhi, Delhi, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 0,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (New Delhi, Delhi, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [
+        "The posting isn't about this field.",
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-22"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/canonical/jobs/head-of-security-operations",
     "title": "Head of Security Operations",
     "company": "Canonical",
@@ -3844,7 +4084,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-21"
+    "scanned_date": "2026-12-22"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -3888,7 +4128,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-21"
+    "scanned_date": "2026-12-22"
   },
   {
     "job_id": "jsp_indeed_in-cfaf59843e530200",
@@ -3928,7 +4168,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-12-21"
+    "scanned_date": "2026-12-22"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -4315,6 +4555,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-21"
+    "scanned_date": "2026-12-22"
   }
 ]
