@@ -1099,6 +1099,43 @@
     "scanned_date": "2026-12-21"
   },
   {
+    "job_id": "li_59466d006c",
+    "title": "Head of Cybersecurity & AI Security Practice",
+    "company": "US Tech Solutions",
+    "location": "Noida, Uttar Pradesh, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/head-of-cybersecurity-ai-security-practice-at-us-tech-solutions-4503513979?position=5&pageNum=0&refId=WCtfS8nuuzBQBDDJt0Risg%3D%3D&trackingId=JG2YEKPfc0USwN9UL7SaVA%3D%3D",
+    "description": "Head of Cybersecurity & AI Security Practice at US Tech Solutions — Noida, Uttar Pradesh, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-22",
+    "suggested_profile": "vikas",
+    "vikas_score": 77,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “Head of Cybersecurity”.",
+        "Seniority fits (Head).",
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 0,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field.",
+        "A stretch: the title is a step or two above Deputy Manager."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-23"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/one-identity/jobs/principal-security-engineer-cloud-and-infrastructure-security",
     "title": "Principal Security Engineer Cloud and Infrastructure Security",
     "company": "One Identity",
@@ -1174,49 +1211,6 @@
     },
     "status": "new",
     "scanned_date": "2026-11-19"
-  },
-  {
-    "job_id": "rok_1138681",
-    "title": "Senior Security Engineer AI and Cloud",
-    "company": "SimSpace Corporation",
-    "location": "Remote (worldwide)",
-    "salary": "110000",
-    "posted_date": "2026-12-06",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-    "source": "RemoteOK",
-    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
-    "vikas_score": 75,
-    "vikas_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "SOC 2",
-        "Kubernetes"
-      ]
-    },
-    "diksha_score": 92,
-    "diksha_fit": {
-      "band": "Excellent fit",
-      "reasons": [
-        "Title is in the right field (Cloud).",
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "GCP",
-        "VMware",
-        "Networking"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-22"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1487,50 +1481,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-22"
-  },
-  {
-    "job_id": "jcy_156123",
-    "title": "Senior Product Security Engineer",
-    "company": "AlphaSense",
-    "location": "Remote (Ireland)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-22",
-    "url": "https://jobicy.com/jobs/156123-senior-product-security-engineer",
-    "source": "Jobicy",
-    "description": "About AlphaSense:   \n AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, and automate complex workflows with high-quality outputs. With AI solutions like Generative Search, Generative Grid, and Deep Research, AlphaSense delivers the clarity and depth professionals need to navigate complexity and obtain accurate, real-time information quickly. For more information, visit  www.alpha-sense.com . Come join us. \n  About the Role  \n We're looking for a Senior Product Security Engineer to lead the design and implementation of secure, scalable, and trustworthy products across AlphaSense's AI-native platform. You'll work closely with architects, engineering, and product teams to embed security by design throughout the software development lifecycle. \n This role sits at the intersection of AI/ML security, secure architecture, threat modeling, and customer-facing assurance — defining the standards, automation, and frameworks that enable secure, intelligent products at s",
-    "vikas_score": 73,
-    "vikas_fit": {
-      "band": "Good fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: LLM Security, DevSecOps, Secure SDLC, Cloud Security, ISO 27001.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "CISSP",
-        "SOC 2",
-        "Kubernetes",
-        "Python"
-      ]
-    },
-    "diksha_score": 57,
-    "diksha_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: Multi-Cloud, Automation, RBAC, Kubernetes, CI/CD.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Python",
-        "Java"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-22"
+    "scanned_date": "2026-12-23"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -4084,7 +4035,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-22"
+    "scanned_date": "2026-12-23"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -4128,7 +4079,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-22"
+    "scanned_date": "2026-12-23"
   },
   {
     "job_id": "jsp_indeed_in-cfaf59843e530200",
@@ -4168,7 +4119,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-12-22"
+    "scanned_date": "2026-12-23"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -4555,6 +4506,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-22"
+    "scanned_date": "2026-12-23"
   }
 ]
