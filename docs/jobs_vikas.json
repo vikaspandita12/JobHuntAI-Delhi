@@ -1213,6 +1213,49 @@
     "scanned_date": "2026-11-19"
   },
   {
+    "job_id": "rok_1138681",
+    "title": "Senior Security Engineer AI and Cloud",
+    "company": "SimSpace Corporation",
+    "location": "Remote (worldwide)",
+    "salary": "110000",
+    "posted_date": "2026-12-06",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+    "source": "RemoteOK",
+    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
+    "vikas_score": 75,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title is in the right field (Security).",
+        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "SOC 2",
+        "Kubernetes"
+      ]
+    },
+    "diksha_score": 92,
+    "diksha_fit": {
+      "band": "Excellent fit",
+      "reasons": [
+        "Title is in the right field (Cloud).",
+        "Seniority fits (Senior).",
+        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
+        "Remote: workable from Delhi."
+      ],
+      "red_flags": [],
+      "gaps": [
+        "GCP",
+        "VMware",
+        "Networking"
+      ]
+    },
+    "status": "new",
+    "scanned_date": "2026-12-26"
+  },
+  {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
     "title": "Manager, Global IT Security Operations",
     "company": "Lonza",
@@ -1481,7 +1524,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-25"
+    "scanned_date": "2026-12-26"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -4035,7 +4078,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-25"
+    "scanned_date": "2026-12-26"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -4079,47 +4122,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-25"
-  },
-  {
-    "job_id": "jsp_indeed_in-cfaf59843e530200",
-    "title": "Founding Member, Cyber Security Engineer (Delhi NCR - Hybrid)",
-    "company": "J.S. Held",
-    "location": "DL, India (Remote)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-18",
-    "url": "https://jobs.smartrecruiters.com/JSHeldLLC/744000167934706-founding-member-cyber-security-engineer-delhi-ncr-hybrid-",
-    "source": "Indeed",
-    "via": "JobSpy",
-    "apply_email": "jobs@jsheld.com",
-    "description": "**Company Description**\n\n**Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work?**\n\nJ.S. Held is a global consulting firm that combines technical, scientific, financial, and strategic expertise to advise clients seeking to realize value and mitigate risk. Our professionals serve as trusted advisors to organizations facing high stakes matters demanding urgent attention, staunch integrity, proven experience, clear-cut analysis, and an understanding of both tangible and intangible assets.\n\nThe firm provides a comprehensive suite of services, products, and data that enables clients to navigate complex, contentious, and often catastrophic situations.\n\n **Job Description**\n\nAs a founding member of our new New Delhi hub, the Cyber Security Engineer will have a unique opportunity to help shape our growing presence in India while contributing directly to our global cyber security initiatives.\n\nThis is a hands-on, highly versatile role that serves as a trusted extension of the Director of Cyber Security Engineering & Operations. You will take ownership of a wide range of responsibilities, from engineering projects and operational issues to vendor coordination, M&A security assessments, urgent vulnerability response, and executive-level deliverables.\n\nYour focus will be on securing our core business platforms, including infrastructure, networks, endpoints, email, data, cloud, and AI environments, ",
-    "vikas_score": 65,
-    "vikas_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Title is in the right field (Cyber).",
-        "Posting asks for skills in the profile: CSPM, DLP, EDR, MDR, Cloud Security.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [
-        "This reads as an individual-contributor role well below 14 years of security leadership."
-      ],
-      "gaps": [
-        "Zscaler"
-      ]
-    },
-    "diksha_score": 55,
-    "diksha_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Posting asks for skills in the profile: AWS, Automation, Storage, Azure Policy, IAM.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": []
-    },
-    "status": "new",
-    "scanned_date": "2026-12-25"
+    "scanned_date": "2026-12-26"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -4272,7 +4275,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-25"
+    "scanned_date": "2026-12-26"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -4426,7 +4429,7 @@
       "gaps": []
     },
     "status": "new",
-    "scanned_date": "2026-12-25"
+    "scanned_date": "2026-12-26"
   },
   {
     "job_id": "fh_hiring-for-information-security-compliance-manager-q-way-tec",
@@ -4585,6 +4588,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-25"
+    "scanned_date": "2026-12-26"
   }
 ]
