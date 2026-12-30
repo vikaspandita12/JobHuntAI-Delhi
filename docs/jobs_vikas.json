@@ -1250,21 +1250,21 @@
     "scanned_date": "2026-11-19"
   },
   {
-    "job_id": "jcy_172525",
-    "title": "Senior Infrastructure Security Engineer",
-    "company": "Filigran",
-    "location": "Remote (France)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-28",
-    "url": "https://jobicy.com/jobs/172525-senior-infrastructure-security-engineer",
-    "source": "Jobicy",
-    "description": "🌀 The Company \n\n  Founded in 2022,  Filigran  is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action.  \n Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informed approach to Continuous Threat Exposure Management (CTEM). Our eXtended Threat Management (XTM) platform brings together threat intelligence, exposure validation and cyber risk reduction, enabling organizations to better understand their threat landscape and take action. \n At the heart of Filigran is our open-source approach. Our vision is to unite defenders into a global community to make security more open, resilient and collaborative. \n As Filigran continues to scale globally, we are building the organization, infrastructure and capabilities needed for our next stage of growth. How we scale matters just as much as how fast we scale: our CORE values: Cohesion, Openness, Responsibility and Equity shape how we work together, make decisions and build for the future. \n\n  🎯 The Role  \n We're looking for a Staff Infrastructure Security Engineer to join our Digital Security team and secure the infrastructure that runs the XTM platform (OpenCTI, OpenAEV, XTM One, XTM Hub). You'll work side by side with Platform Engineering on our own bare-metal Kubernetes cloud, on public clouds, and in sovereign and regulated environments. You'll help protect the data our customers entrust t",
+    "job_id": "rok_1138681",
+    "title": "Senior Security Engineer AI and Cloud",
+    "company": "SimSpace Corporation",
+    "location": "Remote (worldwide)",
+    "salary": "110000",
+    "posted_date": "2026-12-06",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+    "source": "RemoteOK",
+    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
     "vikas_score": 75,
     "vikas_fit": {
       "band": "Good fit",
       "reasons": [
         "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: CTEM, CSPM, EDR, Vulnerability Management, Cloud Security.",
+        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
@@ -1273,23 +1273,24 @@
         "Kubernetes"
       ]
     },
-    "diksha_score": 79,
+    "diksha_score": 92,
     "diksha_fit": {
-      "band": "Good fit",
+      "band": "Excellent fit",
       "reasons": [
-        "Title is in the right field (Infrastructure).",
+        "Title is in the right field (Cloud).",
         "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: Terraform, Kubernetes, Monitoring.",
+        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "Ansible",
-        "Helm"
+        "GCP",
+        "VMware",
+        "Networking"
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-29"
+    "scanned_date": "2026-12-30"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1560,7 +1561,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-29"
+    "scanned_date": "2026-12-30"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -4114,7 +4115,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-29"
+    "scanned_date": "2026-12-30"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -4158,7 +4159,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-29"
+    "scanned_date": "2026-12-30"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -4311,7 +4312,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-29"
+    "scanned_date": "2026-12-30"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -4585,6 +4586,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-29"
+    "scanned_date": "2026-12-30"
   }
 ]
