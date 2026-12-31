@@ -1173,6 +1173,43 @@
     "scanned_date": "2026-12-27"
   },
   {
+    "job_id": "li_4be93ec694",
+    "title": "InfoSec Manager/ Virtual CISO",
+    "company": "Vinculum Group",
+    "location": "Noida, Uttar Pradesh, India",
+    "source": "LinkedIn",
+    "url": "https://in.linkedin.com/jobs/view/infosec-manager-virtual-ciso-at-vinculum-group-4506299222?position=4&pageNum=0&refId=ZJU7nmEhZGt9jnUfvu5uDA%3D%3D&trackingId=jglRwJaviBHJcn%2BnJXMC0Q%3D%3D",
+    "description": "InfoSec Manager/ Virtual CISO at Vinculum Group — Noida, Uttar Pradesh, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-30",
+    "suggested_profile": "vikas",
+    "vikas_score": 77,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “CISO”.",
+        "Seniority fits (CISO).",
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 25,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Seniority fits (Manager).",
+        "Based in Delhi NCR (Noida, Uttar Pradesh, India)."
+      ],
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-31"
+  },
+  {
     "job_id": "hml_https://himalayas.app/companies/one-identity/jobs/principal-security-engineer-cloud-and-infrastructure-security",
     "title": "Principal Security Engineer Cloud and Infrastructure Security",
     "company": "One Identity",
@@ -1250,47 +1287,46 @@
     "scanned_date": "2026-11-19"
   },
   {
-    "job_id": "rok_1138681",
-    "title": "Senior Security Engineer AI and Cloud",
-    "company": "SimSpace Corporation",
-    "location": "Remote (worldwide)",
-    "salary": "110000",
-    "posted_date": "2026-12-06",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-    "source": "RemoteOK",
-    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
+    "job_id": "jcy_173685",
+    "title": "Senior Security Engineer",
+    "company": "Airtm",
+    "location": "Remote (LATAM)",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-31",
+    "url": "https://jobicy.com/jobs/173685-senior-security-engineer-3",
+    "source": "Jobicy",
+    "description": "About us:  \n  Airtm  is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. \n The problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are slow, expensive, and often lose value to inflation. This limits the potential of millions of talented individuals. \n Airtm’s solution is a swift and comprehensive financial platform that facilitates low-value cross-border payments and local cash-outs. As pioneers in stablecoin-payment infrastructure, Airtm has built the most advanced cross-border payment system available on the market. \n As a company married to the world of online work, Airtm will go beyond payments to build the necessary infrastructure the online-work economy needs to thrive. We are fostering an entirely new economy, giving individuals, communities, and countries the tools to take control of their financial destinies.  \n About the Role \n We're looking for a Senior Security Engineer to build and lead security at Airtm, reporting to the VP of Engineering. You'll own the security posture of the systems that move people's money across borders, from application code and cloud infrastructure to identity, vendors, and incident response. You'll set the strategy, build the team and the practices around it, and stay hands-on enough to make the hard techni",
     "vikas_score": 75,
     "vikas_fit": {
       "band": "Good fit",
       "reasons": [
         "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
+        "Posting asks for skills in the profile: SAST, DAST, SIEM, Incident Response, AWS.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
         "SOC 2",
-        "Kubernetes"
+        "Kubernetes",
+        "Forensics"
       ]
     },
-    "diksha_score": 92,
+    "diksha_score": 62,
     "diksha_fit": {
-      "band": "Excellent fit",
+      "band": "Possible fit",
       "reasons": [
-        "Title is in the right field (Cloud).",
         "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
+        "Posting asks for skills in the profile: AWS, Terraform, Infrastructure-as-Code, IAM, RBAC.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "GCP",
-        "VMware",
+        "Datadog",
         "Networking"
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-30"
+    "scanned_date": "2026-12-31"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1561,7 +1597,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-30"
+    "scanned_date": "2026-12-31"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -2390,6 +2426,45 @@
     },
     "status": "new",
     "scanned_date": "2026-12-22"
+  },
+  {
+    "job_id": "jsp_naukri_nk-311226914768",
+    "title": "Security Architect",
+    "company": "Accenture",
+    "location": "Gurugram, India",
+    "salary": "Not disclosed",
+    "posted_date": "2026-12-31",
+    "url": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5987429-S2082085_en&title=Security+Architect&SRC=RECNau",
+    "source": "Naukri",
+    "via": "JobSpy",
+    "apply_email": "",
+    "description": "",
+    "vikas_score": 70,
+    "vikas_fit": {
+      "band": "Good fit",
+      "reasons": [
+        "Title matches a target role: “Security Architect”.",
+        "Based in Delhi NCR (Gurugram, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [],
+      "gaps": []
+    },
+    "diksha_score": 25,
+    "diksha_fit": {
+      "band": "Poor fit",
+      "reasons": [
+        "Seniority fits (Architect).",
+        "Based in Delhi NCR (Gurugram, India).",
+        "Only the title was available; open the posting to confirm."
+      ],
+      "red_flags": [
+        "The posting isn't about this field."
+      ],
+      "gaps": []
+    },
+    "status": "new",
+    "scanned_date": "2026-12-31"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/mashreq/jobs/manager-security-assurance-information-security-group-isg",
@@ -4115,7 +4190,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-30"
+    "scanned_date": "2026-12-31"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
@@ -4159,7 +4234,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-30"
+    "scanned_date": "2026-12-31"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -4312,7 +4387,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-30"
+    "scanned_date": "2026-12-31"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -4586,6 +4661,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-30"
+    "scanned_date": "2026-12-31"
   }
 ]
