@@ -1287,46 +1287,47 @@
     "scanned_date": "2026-11-19"
   },
   {
-    "job_id": "jcy_173685",
-    "title": "Senior Security Engineer",
-    "company": "Airtm",
-    "location": "Remote (LATAM)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-31",
-    "url": "https://jobicy.com/jobs/173685-senior-security-engineer-3",
-    "source": "Jobicy",
-    "description": "About us:  \n  Airtm  is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. \n The problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are slow, expensive, and often lose value to inflation. This limits the potential of millions of talented individuals. \n Airtm’s solution is a swift and comprehensive financial platform that facilitates low-value cross-border payments and local cash-outs. As pioneers in stablecoin-payment infrastructure, Airtm has built the most advanced cross-border payment system available on the market. \n As a company married to the world of online work, Airtm will go beyond payments to build the necessary infrastructure the online-work economy needs to thrive. We are fostering an entirely new economy, giving individuals, communities, and countries the tools to take control of their financial destinies.  \n About the Role \n We're looking for a Senior Security Engineer to build and lead security at Airtm, reporting to the VP of Engineering. You'll own the security posture of the systems that move people's money across borders, from application code and cloud infrastructure to identity, vendors, and incident response. You'll set the strategy, build the team and the practices around it, and stay hands-on enough to make the hard techni",
+    "job_id": "rok_1138681",
+    "title": "Senior Security Engineer AI and Cloud",
+    "company": "SimSpace Corporation",
+    "location": "Remote (worldwide)",
+    "salary": "110000",
+    "posted_date": "2026-12-06",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+    "source": "RemoteOK",
+    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
     "vikas_score": 75,
     "vikas_fit": {
       "band": "Good fit",
       "reasons": [
         "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: SAST, DAST, SIEM, Incident Response, AWS.",
+        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
         "SOC 2",
-        "Kubernetes",
-        "Forensics"
+        "Kubernetes"
       ]
     },
-    "diksha_score": 62,
+    "diksha_score": 92,
     "diksha_fit": {
-      "band": "Possible fit",
+      "band": "Excellent fit",
       "reasons": [
+        "Title is in the right field (Cloud).",
         "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, Infrastructure-as-Code, IAM, RBAC.",
+        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "Datadog",
+        "GCP",
+        "VMware",
         "Networking"
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-31"
+    "scanned_date": "2027-01-01"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1597,7 +1598,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-31"
+    "scanned_date": "2027-01-01"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -4190,51 +4191,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-31"
-  },
-  {
-    "job_id": "hml_https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore",
-    "title": "Security and Compliance Engineer_Offshore",
-    "company": "Photon",
-    "location": "Remote (India)",
-    "salary": "Not disclosed",
-    "posted_date": "2026-12-02",
-    "url": "https://himalayas.app/companies/photon/jobs/security-and-compliance-engineer_offshore?utm_source=api",
-    "source": "Himalayas",
-    "description": "About the Role  We're seeking a hands-on and detail-oriented Security and Compliance Engineer to drive security across our applications, infrastructure, and compliance programs-especially in a healthcare environment. This role combines security engineering, DevSecOps, and risk management with a strong focus on application, cloud, AI, and data security.  You will work closely with engineering, DevOps, and compliance teams to embed security into the development lifecycle, support regulatory frameworks, and ensure cloud-native environments and AI technologies are secure by design.  Responsibilities  \n Conduct web and mobile application penetration testing, vulnerability scanning, and remediation support across our platforms. \n Integrate DevSecOps practices into CI/CD pipelines, using tools like Snyk, Terraform, and container security scanners. \n Implement and monitor Cloud Security Posture Management (CSPM) tools such as Wiz to secure cloud configurations and infrastructure. \n Partner with DevOps to enforce secure provisioning via Infrastructure as Code (IaC). \n Lead and support compliance initiatives (HIPAA, SOC 2, HITRUST) using platforms like Drata (Compliance-as-a-Service). \n Design and enhance email gateway security (e.g., Barracuda) and bot protection (e.g., WatchGuard) to defend against phishing and automated threats. \n Evaluate and secure chatbots and AI systems, addressing risks like prompt injection, data leakage, and model integrity. \n Drive data security best practic",
-    "vikas_score": 65,
-    "vikas_fit": {
-      "band": "Possible fit",
-      "reasons": [
-        "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: Zero Trust Architecture, DevSecOps, SAST, DAST, CSPM.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [
-        "This reads as an individual-contributor role well below 14 years of security leadership."
-      ],
-      "gaps": [
-        "CISSP",
-        "OSCP",
-        "SOC 2",
-        "HIPAA",
-        "Python"
-      ]
-    },
-    "diksha_score": 47,
-    "diksha_fit": {
-      "band": "Poor fit",
-      "reasons": [
-        "Posting asks for skills in the profile: Microsoft Azure, Terraform, IaC, Bash, Scripting.",
-        "Remote: workable from Delhi."
-      ],
-      "red_flags": [],
-      "gaps": [
-        "Python"
-      ]
-    },
-    "status": "new",
-    "scanned_date": "2026-12-31"
+    "scanned_date": "2027-01-01"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -4387,7 +4344,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-31"
+    "scanned_date": "2027-01-01"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -4661,6 +4618,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2026-12-31"
+    "scanned_date": "2027-01-01"
   }
 ]
