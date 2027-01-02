@@ -1287,47 +1287,41 @@
     "scanned_date": "2026-11-19"
   },
   {
-    "job_id": "rok_1138681",
-    "title": "Senior Security Engineer AI and Cloud",
-    "company": "SimSpace Corporation",
-    "location": "Remote (worldwide)",
-    "salary": "110000",
-    "posted_date": "2026-12-06",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-    "source": "RemoteOK",
-    "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security:  clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI).  The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester).  SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries.  The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world.  The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners.  SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an ",
+    "job_id": "jcy_174452",
+    "title": "Sr. Security Operations Manager",
+    "company": "Carrot",
+    "location": "Remote (Anywhere)",
+    "salary": "Not disclosed",
+    "posted_date": "2027-01-02",
+    "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+    "source": "Jobicy",
+    "description": "About  Carrot :   \n  Carrot  is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide. \n Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at  get-carrot.com . \n  The Opportunity   🚀  \n Carrot is looking for a senior, hands-on security leader to run our security operations and help set the direction for how we adopt AI safely in this space. In this player-coach role, you will own how we detect, investigate, and respond to threats, and you will secure the corporate and AI tools our employees rely on every day. You will build where it has the most impa",
     "vikas_score": 75,
     "vikas_fit": {
       "band": "Good fit",
       "reasons": [
         "Title is in the right field (Security).",
-        "Posting asks for skills in the profile: DLP, Incident Response, Vulnerability Management, Cloud Security, AWS.",
+        "Posting asks for skills in the profile: AI Governance, SIEM, MDR, CrowdStrike, Incident Response.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
       "gaps": [
-        "SOC 2",
-        "Kubernetes"
+        "Okta"
       ]
     },
-    "diksha_score": 92,
+    "diksha_score": 39,
     "diksha_fit": {
-      "band": "Excellent fit",
+      "band": "Poor fit",
       "reasons": [
-        "Title is in the right field (Cloud).",
-        "Seniority fits (Senior).",
-        "Posting asks for skills in the profile: AWS, Terraform, IaC, Scripting, Automation.",
+        "Seniority fits (Sr).",
+        "Posting asks for skills in the profile: Automation.",
         "Remote: workable from Delhi."
       ],
       "red_flags": [],
-      "gaps": [
-        "GCP",
-        "VMware",
-        "Networking"
-      ]
+      "gaps": []
     },
     "status": "new",
-    "scanned_date": "2027-01-01"
+    "scanned_date": "2027-01-02"
   },
   {
     "job_id": "fh_manager-global-it-security-operations-lonza-z63qf5iv",
@@ -1598,7 +1592,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2027-01-01"
+    "scanned_date": "2027-01-02"
   },
   {
     "job_id": "li_13520ed6f3",
@@ -4191,7 +4185,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2027-01-01"
+    "scanned_date": "2027-01-02"
   },
   {
     "job_id": "fh_devsecops-sre-lead-national-e-governance-division-negd-digit",
@@ -4344,7 +4338,7 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2027-01-01"
+    "scanned_date": "2027-01-02"
   },
   {
     "job_id": "hml_https://himalayas.app/companies/rsa-security/jobs/principal-application-security-engineer-i",
@@ -4618,6 +4612,6 @@
       ]
     },
     "status": "new",
-    "scanned_date": "2027-01-01"
+    "scanned_date": "2027-01-02"
   }
 ]
